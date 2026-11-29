@@ -27,6 +27,7 @@ Copy `.env.example` and set:
 | `STRIPE_PRICE_STARTER/GROWTH/SCALE` | yearly price ids |
 | `MAIL_*` | transactional provider (Postmark/SES). `MAIL_FROM_ADDRESS=hello@seattrim.com` |
 | `HORIZON_ADMIN_EMAILS` | who may open `/horizon` |
+| `SUPER_ADMIN_EMAILS` | comma-separated emails of platform super admins, who may open `/admin` (the account's email must be verified) |
 | `DEMO_ENABLED` | `true` (public demo) |
 
 ## Processes

@@ -52,6 +52,11 @@ Route::middleware(['auth', 'verified'])->group(function () {
     })->name('organizations.switch');
 });
 
+// Platform super admins (SUPER_ADMIN_EMAILS). No current organization needed.
+Route::middleware(['auth', 'verified', 'can:superAdmin'])->prefix('admin')->name('admin.')->group(function () {
+    Route::livewire('users', 'pages::admin.users')->name('users');
+});
+
 Route::middleware(['auth', 'verified', 'organization'])->group(function () {
     Route::livewire('dashboard', 'pages::dashboard')->name('dashboard');
     Route::livewire('onboarding', 'pages::onboarding')->name('onboarding');

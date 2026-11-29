@@ -18,6 +18,12 @@ return [
     // Public demo on fixture data (/demo). Disable if you do not want throw-away demo organizations.
     'demo_enabled' => env('DEMO_ENABLED', true),
 
+    // Comma-separated emails of platform super admins (/admin). The account must also have a verified email.
+    'super_admin_emails' => array_values(array_filter(array_map(
+        fn (string $email) => strtolower(trim($email)),
+        explode(',', (string) env('SUPER_ADMIN_EMAILS', '')),
+    ))),
+
     /*
     |--------------------------------------------------------------------------
     | Application Environment

@@ -20,6 +20,12 @@ class PlanResolver
         /** @var Subscription|null $subscription */
         $subscription = $organization->subscriptions()->where('type', 'default')->latest('id')->first();
 
+        return self::forSubscription($subscription);
+    }
+
+    /** The plan a (possibly missing) default subscription maps to; lets lists resolve plans from eager-loaded rows. */
+    public static function forSubscription(?Subscription $subscription): Plan
+    {
         if ($subscription === null || ! $subscription->valid()) {
             return Plans::free();
         }

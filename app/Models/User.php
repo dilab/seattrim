@@ -92,6 +92,16 @@ class User extends Authenticatable implements MustVerifyEmail, PasskeyUser
     }
 
     /**
+     * Platform super admin: listed in SUPER_ADMIN_EMAILS and the address is verified,
+     * so registering a listed address is not enough on its own.
+     */
+    public function isSuperAdmin(): bool
+    {
+        return $this->hasVerifiedEmail()
+            && in_array(strtolower($this->email), config('app.super_admin_emails', []), true);
+    }
+
+    /**
      * Point the user at an organization they belong to. Returns false if not a member.
      */
     public function switchToOrganization(Organization $organization): bool

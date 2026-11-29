@@ -58,6 +58,14 @@
                         {{ __('Settings') }}
                     </flux:sidebar.item>
                 </flux:sidebar.group>
+
+                @can('superAdmin')
+                    <flux:sidebar.group :heading="__('Admin')" class="grid" data-test="admin-nav">
+                        <flux:sidebar.item icon="user-group" :href="route('admin.users')" :current="request()->routeIs('admin.users')" wire:navigate>
+                            {{ __('Users') }}
+                        </flux:sidebar.item>
+                    </flux:sidebar.group>
+                @endcan
             </flux:sidebar.nav>
 
             <flux:spacer />
