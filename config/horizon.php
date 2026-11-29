@@ -45,6 +45,21 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Horizon Admin Emails
+    |--------------------------------------------------------------------------
+    |
+    | Comma-separated list of user emails allowed to open the dashboard in
+    | non-local environments (see HorizonServiceProvider::gate()).
+    |
+    */
+
+    'admin_emails' => array_values(array_filter(array_map(
+        fn (string $email) => strtolower(trim($email)),
+        explode(',', (string) env('HORIZON_ADMIN_EMAILS', '')),
+    ))),
+
+    /*
+    |--------------------------------------------------------------------------
     | Horizon Redis Connection
     |--------------------------------------------------------------------------
     |
