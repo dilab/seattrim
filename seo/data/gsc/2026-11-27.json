@@ -1,0 +1,129 @@
+{
+ "site": "sc-domain:seattrim.com",
+ "origin": "https://seattrim.com",
+ "window": {
+  "from": "2026-10-31",
+  "to": "2026-11-27",
+  "days": 28
+ },
+ "baseline": {
+  "from": "2026-10-03",
+  "to": "2026-10-30",
+  "days": 28
+ },
+ "min_impressions": 10,
+ "totals": {
+  "current": {
+   "clicks": 0,
+   "impressions": 21,
+   "ctr": 0,
+   "position": 5.2
+  },
+  "prior": {
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": null
+  },
+  "delta": {
+   "clicks": 0,
+   "clicks_pct": 0,
+   "impressions": 21,
+   "impressions_pct": null,
+   "position": null
+  }
+ },
+ "pages": [
+  {
+   "path": "/blog/zoom-deactivated-user-still-using-a-license",
+   "url": "https://seattrim.com/blog/zoom-deactivated-user-still-using-a-license",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 6.2,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 11,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/blog/zoom-inactive-users-report-explained",
+   "url": "https://seattrim.com/blog/zoom-inactive-users-report-explained",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 3.7,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 6,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/",
+   "url": "https://seattrim.com/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 1.7,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 3,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/zoom-license-audit",
+   "url": "https://seattrim.com/zoom-license-audit",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 1,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  }
+ ],
+ "striking": [],
+ "top_queries": [],
+ "decaying_count": 0
+}
