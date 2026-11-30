@@ -1,0 +1,2990 @@
+{
+ "date": "2026-11-30",
+ "budget": 1,
+ "spend": 0.3174,
+ "competitors": [],
+ "competitor_note": "competitors and serp-competitors both returned 0 rows",
+ "gathered": 445,
+ "distinct": 436,
+ "clusters": {
+  "reclaim-licenses": [
+   {
+    "keyword": "zoom license types",
+    "variants": [
+     {
+      "keyword": "zoom account types",
+      "volume": 90
+     },
+     {
+      "keyword": "zoom account type",
+      "volume": 90
+     },
+     {
+      "keyword": "types of zoom account",
+      "volume": 70
+     },
+     {
+      "keyword": "zoom account options",
+      "volume": 70
+     },
+     {
+      "keyword": "zoom account levels",
+      "volume": 40
+     },
+     {
+      "keyword": "zoom license options",
+      "volume": 20
+     },
+     {
+      "keyword": "zoom subscription levels",
+      "volume": 20
+     },
+     {
+      "keyword": "zoom account plan",
+      "volume": 20
+     }
+    ],
+    "topic_volume": 510,
+    "kd": 28,
+    "intent": "informational",
+    "source": "suggestions:zoom license",
+    "type": "write",
+    "rank_ours": null,
+    "score": 367,
+    "kept": true
+   },
+   {
+    "keyword": "zoom basic license",
+    "variants": [
+     {
+      "keyword": "basic zoom account",
+      "volume": 40
+     },
+     {
+      "keyword": "zoom meetings basic license",
+      "volume": 30
+     },
+     {
+      "keyword": "zoom basic account",
+      "volume": 210
+     }
+    ],
+    "topic_volume": 420,
+    "kd": 27,
+    "intent": "informational",
+    "source": "suggestions:zoom account",
+    "type": "write",
+    "rank_ours": null,
+    "score": 307,
+    "kept": true,
+    "canonical_note": "informational phrasing used as canonical; the highest-volume variant is navigational"
+   },
+   {
+    "keyword": "zoom license",
+    "variants": [],
+    "topic_volume": 590,
+    "kd": 49,
+    "intent": "informational",
+    "source": "suggestions:zoom license",
+    "type": "write",
+    "rank_ours": null,
+    "score": 301,
+    "kept": true
+   },
+   {
+    "keyword": "how to add users to zoom account",
+    "variants": [
+     {
+      "keyword": "add users to zoom account",
+      "volume": 50
+     },
+     {
+      "keyword": "add user to zoom account",
+      "volume": 50
+     },
+     {
+      "keyword": "how to add licensed users to zoom account",
+      "volume": 20
+     },
+     {
+      "keyword": "zoom add user",
+      "volume": 20
+     },
+     {
+      "keyword": "zoom add users",
+      "volume": 20
+     },
+     {
+      "keyword": "how do i add someone to my zoom account",
+      "volume": 20
+     },
+     {
+      "keyword": "adding users to zoom account",
+      "volume": 50
+     }
+    ],
+    "topic_volume": 260,
+    "kd": 26,
+    "intent": "informational",
+    "source": "suggestions:zoom account",
+    "type": "write",
+    "rank_ours": null,
+    "score": 192,
+    "kept": true,
+    "canonical_note": "informational phrasing used as canonical; the highest-volume variant is navigational"
+   }
+  ],
+  "inactive-users": [],
+  "offboarding": [
+   {
+    "keyword": "how to deactivate zoom account",
+    "variants": [],
+    "topic_volume": 210,
+    "kd": 1,
+    "intent": "informational",
+    "source": "suggestions:zoom account",
+    "type": "write",
+    "rank_ours": null,
+    "score": 166,
+    "kept": true
+   },
+   {
+    "keyword": "transfer zoom account ownership",
+    "variants": [
+     {
+      "keyword": "change account owner zoom",
+      "volume": 20
+     },
+     {
+      "keyword": "zoom change account owner",
+      "volume": 20
+     },
+     {
+      "keyword": "change zoom account owner",
+      "volume": 20
+     }
+    ],
+    "topic_volume": 80,
+    "kd": 0,
+    "intent": "transactional",
+    "source": "suggestions:zoom account",
+    "type": "write",
+    "rank_ours": null,
+    "score": 64,
+    "kept": true
+   }
+  ],
+  "renewal": [
+   {
+    "keyword": "how to cancel zoom subscription",
+    "variants": [
+     {
+      "keyword": "cancelling zoom subscription",
+      "volume": 1000
+     },
+     {
+      "keyword": "cancel zoom subscription",
+      "volume": 1000
+     },
+     {
+      "keyword": "zoom cancel subscription",
+      "volume": 390
+     },
+     {
+      "keyword": "how do i cancel my zoom subscription",
+      "volume": 390
+     },
+     {
+      "keyword": "how to cancel my zoom subscription",
+      "volume": 210
+     },
+     {
+      "keyword": "how-to cancel my zoom subscription",
+      "volume": 210
+     },
+     {
+      "keyword": "how to cancel a zoom subscription",
+      "volume": 110
+     },
+     {
+      "keyword": "zoom subscription cancellation",
+      "volume": 110
+     },
+     {
+      "keyword": "zoom subscription cancel",
+      "volume": 110
+     },
+     {
+      "keyword": "how do i cancel zoom subscription",
+      "volume": 110
+     },
+     {
+      "keyword": "zoom us billing cancel subscription",
+      "volume": 90
+     },
+     {
+      "keyword": "cancel my zoom subscription",
+      "volume": 90
+     },
+     {
+      "keyword": "how do you cancel zoom subscription",
+      "volume": 50
+     },
+     {
+      "keyword": "how to cancel zoom workplace subscription",
+      "volume": 40
+     },
+     {
+      "keyword": "how can i cancel my zoom subscription",
+      "volume": 30
+     },
+     {
+      "keyword": "how do i cancel a zoom subscription",
+      "volume": 30
+     },
+     {
+      "keyword": "can you cancel zoom subscription at any time",
+      "volume": 30
+     },
+     {
+      "keyword": "zoom how to cancel subscription",
+      "volume": 30
+     },
+     {
+      "keyword": "how to cancel your zoom subscription",
+      "volume": 30
+     },
+     {
+      "keyword": "how cancel zoom subscription",
+      "volume": 20
+     },
+     {
+      "keyword": "how to stop zoom subscription",
+      "volume": 20
+     },
+     {
+      "keyword": "canceling zoom subscription",
+      "volume": 20
+     },
+     {
+      "keyword": "how to end zoom subscription",
+      "volume": 20
+     }
+    ],
+    "topic_volume": 5740,
+    "kd": 7,
+    "intent": "informational",
+    "source": "suggestions:zoom subscription",
+    "type": "write",
+    "rank_ours": null,
+    "score": 4271,
+    "kept": true
+   }
+  ]
+ },
+ "unclustered": [],
+ "dropped_notes": {
+  "delete zoom account (topic ~5000/mo, kd 12)": "consumer self-service intent, not the admin ICP",
+  "zoom license cost / subscription cost / account price": "never-write: Zoom prices",
+  "zoom billing, zoom admin, zoom user management, logins": "navigational",
+  "zoom room/webinar/phone license": "other Zoom products, not Licensed meeting seats",
+  "join without account, free account limits, create account": "consumer, off-subject"
+ },
+ "filtered_out": [
+  {
+   "keyword": "zoom pro account",
+   "volume": 1900,
+   "kd": 59,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom professional account",
+   "volume": 1900,
+   "kd": 60,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account login",
+   "volume": 1600,
+   "kd": 48,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account log in",
+   "volume": 1600,
+   "kd": 37,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to delete zoom account",
+   "volume": 1300,
+   "kd": 12,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to delete a zoom account",
+   "volume": 1300,
+   "kd": 4,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "delete zoom account",
+   "volume": 720,
+   "kd": 13,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account cost",
+   "volume": 720,
+   "kd": 44,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "deleting zoom account",
+   "volume": 720,
+   "kd": 14,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom delete account",
+   "volume": 720,
+   "kd": 6,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account settings",
+   "volume": 590,
+   "kd": 56,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how much is a zoom account",
+   "volume": 480,
+   "kd": 37,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "do you need a zoom account to join a meeting",
+   "volume": 480,
+   "kd": 45,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "do i need a zoom account to join a meeting",
+   "volume": 320,
+   "kd": 40,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account price",
+   "volume": 320,
+   "kd": 13,
+   "intent": "commercial",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account pricing",
+   "volume": 320,
+   "kd": 13,
+   "intent": "commercial",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "can you join a zoom meeting without an account",
+   "volume": 320,
+   "kd": 25,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how much does a zoom account cost",
+   "volume": 320,
+   "kd": 23,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "cost of zoom account",
+   "volume": 260,
+   "kd": 30,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "my zoom account",
+   "volume": 260,
+   "kd": 42,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom free account time limit",
+   "volume": 260,
+   "kd": 14,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "can i join a zoom meeting without an account",
+   "volume": 210,
+   "kd": 25,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to create a zoom account",
+   "volume": 210,
+   "kd": 40,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to create zoom account",
+   "volume": 210,
+   "kd": 40,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to cancel zoom account",
+   "volume": 210,
+   "kd": 14,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "free zoom account time limit",
+   "volume": 170,
+   "kd": 16,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account management",
+   "volume": 170,
+   "kd": 33,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom business account price",
+   "volume": 140,
+   "kd": 22,
+   "intent": "commercial",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "cancel zoom account",
+   "volume": 140,
+   "kd": 10,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "commercial zoom account",
+   "volume": 140,
+   "kd": 46,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "cancelling zoom account",
+   "volume": 140,
+   "kd": 10,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom cancel account",
+   "volume": 140,
+   "kd": 10,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "can i record a zoom meeting with a free account",
+   "volume": 110,
+   "kd": 11,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "paid zoom account",
+   "volume": 110,
+   "kd": 45,
+   "intent": "commercial",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "pay zoom account",
+   "volume": 110,
+   "kd": 45,
+   "intent": "transactional",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom login my account",
+   "volume": 110,
+   "kd": 46,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "can you use zoom without an account",
+   "volume": 110,
+   "kd": 23,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "what is a commercial zoom account",
+   "volume": 110,
+   "kd": 19,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom workplace pro account",
+   "volume": 90,
+   "kd": 47,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how much is a paid zoom account",
+   "volume": 90,
+   "kd": 27,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom education account",
+   "volume": 90,
+   "kd": 37,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "login zoom account",
+   "volume": 90,
+   "kd": 48,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom free account limits",
+   "volume": 90,
+   "kd": 27,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom my account",
+   "volume": 90,
+   "kd": 43,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "do you need an account to use zoom",
+   "volume": 90,
+   "kd": 24,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom free account limitations",
+   "volume": 90,
+   "kd": 21,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom free account limit",
+   "volume": 90,
+   "kd": 17,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to delete my zoom account",
+   "volume": 90,
+   "kd": 2,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "upgrading zoom account",
+   "volume": 70,
+   "kd": 22,
+   "intent": "transactional",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "upgrade zoom account",
+   "volume": 70,
+   "kd": 18,
+   "intent": "transactional",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account for nonprofits",
+   "volume": 70,
+   "kd": 21,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "creating new zoom account",
+   "volume": 70,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom pro account price",
+   "volume": 70,
+   "kd": 17,
+   "intent": "commercial",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom professional account price",
+   "volume": 70,
+   "kd": 15,
+   "intent": "commercial",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "cost for zoom account",
+   "volume": 70,
+   "kd": 33,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "can you record a zoom meeting with a free account",
+   "volume": 70,
+   "kd": 10,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account sign in",
+   "volume": 70,
+   "kd": 49,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account for nonprofit",
+   "volume": 70,
+   "kd": 21,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to unlock zoom account",
+   "volume": 70,
+   "kd": 3,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "create new zoom account",
+   "volume": 70,
+   "kd": 0,
+   "intent": "transactional",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to set up zoom account",
+   "volume": 70,
+   "kd": 33,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to cancel my zoom account",
+   "volume": 70,
+   "kd": 10,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "my zoom account login",
+   "volume": 70,
+   "kd": 49,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to cancel a zoom account",
+   "volume": 70,
+   "kd": 9,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to upgrade zoom account",
+   "volume": 70,
+   "kd": 24,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "do i need an account to use zoom",
+   "volume": 50,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "business zoom account",
+   "volume": 50,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how much does it cost to have a zoom account",
+   "volume": 50,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "can you join zoom meeting without an account",
+   "volume": 50,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to set up a free zoom account",
+   "volume": 50,
+   "kd": 43,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "do you need zoom account to join meeting",
+   "volume": 50,
+   "kd": 31,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how much is a zoom pro account",
+   "volume": 50,
+   "kd": 19,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "can i use zoom without an account",
+   "volume": 50,
+   "kd": 31,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account set up",
+   "volume": 50,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to activate zoom account",
+   "volume": 50,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "do you need an account to join a zoom meeting",
+   "volume": 50,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account setup",
+   "volume": 50,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how much is a zoom account per month",
+   "volume": 50,
+   "kd": 21,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to open a zoom account",
+   "volume": 50,
+   "kd": 41,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "create zoom account free",
+   "volume": 50,
+   "kd": 0,
+   "intent": "transactional",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "creating free zoom account",
+   "volume": 50,
+   "kd": 0,
+   "intent": "transactional",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom web portal account management",
+   "volume": 50,
+   "kd": 27,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom for healthcare account",
+   "volume": 50,
+   "kd": 19,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "can you create a zoom meeting without an account",
+   "volume": 50,
+   "kd": 41,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "free zoom account limitations",
+   "volume": 50,
+   "kd": 31,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "rutgers zoom account",
+   "volume": 50,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom student account",
+   "volume": 50,
+   "kd": 23,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "hipaa compliant zoom account",
+   "volume": 50,
+   "kd": 19,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how do i delete a zoom account",
+   "volume": 50,
+   "kd": 1,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom developer account",
+   "volume": 50,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "basic zoom account time limit",
+   "volume": 40,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "umd zoom account",
+   "volume": 40,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how much is a zoom business account",
+   "volume": 40,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom commercial account",
+   "volume": 40,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "two zoom meetings at once on same account",
+   "volume": 40,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "purchase zoom account",
+   "volume": 40,
+   "kd": 0,
+   "intent": "transactional",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "login to zoom account",
+   "volume": 40,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "can i record on zoom with a free account",
+   "volume": 40,
+   "kd": 22,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "getting a zoom account",
+   "volume": 40,
+   "kd": 0,
+   "intent": "transactional",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "create zoom meeting link without account",
+   "volume": 40,
+   "kd": 24,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "nonprofit zoom account",
+   "volume": 40,
+   "kd": 7,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom enterprise account",
+   "volume": 40,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "do you need an account for zoom",
+   "volume": 40,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "professional zoom account",
+   "volume": 40,
+   "kd": 57,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom meeting without account",
+   "volume": 40,
+   "kd": 25,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "can you record on zoom with a free account",
+   "volume": 40,
+   "kd": 11,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "pro zoom account",
+   "volume": 40,
+   "kd": 59,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom tan account",
+   "volume": 40,
+   "kd": 1,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to delete your zoom account",
+   "volume": 40,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom without account",
+   "volume": 40,
+   "kd": 24,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to get a free zoom account",
+   "volume": 40,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to close zoom account",
+   "volume": 40,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom trial account",
+   "volume": 40,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "cost of a zoom account",
+   "volume": 40,
+   "kd": 6,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "can you join zoom without an account",
+   "volume": 40,
+   "kd": 22,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "can you join a zoom call without an account",
+   "volume": 40,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "unc zoom account",
+   "volume": 40,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "login to my zoom account",
+   "volume": 40,
+   "kd": 23,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "do you need a zoom account to create a meeting",
+   "volume": 40,
+   "kd": 42,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom administrator account",
+   "volume": 30,
+   "kd": 21,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to upgrade my zoom account",
+   "volume": 30,
+   "kd": 21,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom premium account",
+   "volume": 30,
+   "kd": 0,
+   "intent": "transactional",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how much is a personal zoom account",
+   "volume": 30,
+   "kd": 35,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to set up a zoom account for free",
+   "volume": 30,
+   "kd": 43,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom admin account",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom limits for free account",
+   "volume": 30,
+   "kd": 33,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "ut zoom account",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom meetings account",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "do i need a zoom account to host a meeting",
+   "volume": 30,
+   "kd": 27,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account invitation",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to close a zoom account",
+   "volume": 30,
+   "kd": 9,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "close zoom account",
+   "volume": 30,
+   "kd": 14,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "joining zoom meeting without account",
+   "volume": 30,
+   "kd": 16,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom personal account cost",
+   "volume": 30,
+   "kd": 41,
+   "intent": "commercial",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "yale zoom account",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "stanford zoom account",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "sign into zoom account",
+   "volume": 30,
+   "kd": 44,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "delete my zoom account",
+   "volume": 30,
+   "kd": 11,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how do i cancel zoom account",
+   "volume": 30,
+   "kd": 8,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom business account cost",
+   "volume": 30,
+   "kd": 23,
+   "intent": "commercial",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "join zoom meeting without account",
+   "volume": 30,
+   "kd": 22,
+   "intent": "transactional",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "can i create a zoom meeting without an account",
+   "volume": 30,
+   "kd": 40,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "can you record on a free zoom account",
+   "volume": 30,
+   "kd": 18,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "cuny zoom account",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "sign up for a free zoom account",
+   "volume": 30,
+   "kd": 21,
+   "intent": "transactional",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "legal zoom account",
+   "volume": 30,
+   "kd": 3,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how much does zoom account cost",
+   "volume": 30,
+   "kd": 24,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "change email on zoom account",
+   "volume": 30,
+   "kd": 7,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom meeting account",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account locked due to multiple attempts",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account locked",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how much for zoom account",
+   "volume": 30,
+   "kd": 23,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom basic account time limit",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom limit for free account",
+   "volume": 30,
+   "kd": 2,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how do you delete a zoom account",
+   "volume": 30,
+   "kd": 11,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how do i upgrade my zoom account",
+   "volume": 30,
+   "kd": 20,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how much is zoom account",
+   "volume": 30,
+   "kd": 24,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom phone account",
+   "volume": 20,
+   "kd": 48,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "do you need a zoom account to join meeting",
+   "volume": 20,
+   "kd": 45,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "join a zoom meeting without an account",
+   "volume": 20,
+   "kd": 22,
+   "intent": "transactional",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how do i log into my zoom account",
+   "volume": 20,
+   "kd": 35,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account executive",
+   "volume": 20,
+   "kd": 12,
+   "intent": "commercial",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account id",
+   "volume": 20,
+   "kd": 10,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how do i know if i have a zoom account",
+   "volume": 20,
+   "kd": 37,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "limitations of free zoom account",
+   "volume": 20,
+   "kd": 27,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom my account login",
+   "volume": 20,
+   "kd": 46,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "personal zoom account cost",
+   "volume": 20,
+   "kd": 41,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "do i need zoom account to join meeting",
+   "volume": 20,
+   "kd": 27,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to create an account on zoom",
+   "volume": 20,
+   "kd": 15,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "iu zoom account",
+   "volume": 20,
+   "kd": 5,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "can one zoom account host multiple meetings",
+   "volume": 20,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom non profit account",
+   "volume": 20,
+   "kd": 14,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "account management zoom",
+   "volume": 20,
+   "kd": 33,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "commercial zoom account meaning",
+   "volume": 20,
+   "kd": 18,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "purdue zoom account",
+   "volume": 20,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "columbia zoom account",
+   "volume": 20,
+   "kd": 12,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "harvard zoom account",
+   "volume": 20,
+   "kd": 4,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom pro account login",
+   "volume": 20,
+   "kd": 48,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom sub account",
+   "volume": 20,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom rooms account",
+   "volume": 20,
+   "kd": 44,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account consolidation",
+   "volume": 20,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "terminate zoom account",
+   "volume": 20,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account executive salary",
+   "volume": 20,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how much is a business zoom account",
+   "volume": 20,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "ucla zoom account",
+   "volume": 20,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom time limit free account",
+   "volume": 20,
+   "kd": 16,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom organization account",
+   "volume": 20,
+   "kd": 19,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account info",
+   "volume": 20,
+   "kd": 59,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to get free zoom account",
+   "volume": 20,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account information",
+   "volume": 20,
+   "kd": 59,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how do i delete zoom account",
+   "volume": 20,
+   "kd": 1,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "can you record zoom meetings with free account",
+   "volume": 20,
+   "kd": 10,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to join a zoom meeting without an account",
+   "volume": 20,
+   "kd": 8,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to open zoom account",
+   "volume": 20,
+   "kd": 49,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "do you need a zoom account to host a meeting",
+   "volume": 20,
+   "kd": 13,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "can i join zoom meeting without account",
+   "volume": 20,
+   "kd": 25,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "create zoom meeting without account",
+   "volume": 20,
+   "kd": 17,
+   "intent": "transactional",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "limits of free zoom account",
+   "volume": 20,
+   "kd": 27,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "byu zoom account",
+   "volume": 20,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom nonprofit account",
+   "volume": 20,
+   "kd": 23,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "uiuc zoom account",
+   "volume": 20,
+   "kd": 25,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to delete zoom account on mobile",
+   "volume": 20,
+   "kd": 38,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "uw zoom account",
+   "volume": 20,
+   "kd": 15,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to get zoom account",
+   "volume": 20,
+   "kd": 44,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "student zoom account",
+   "volume": 20,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "setting up zoom account",
+   "volume": 20,
+   "kd": 39,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how much is zoom business account",
+   "volume": 20,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom sign in your account",
+   "volume": 20,
+   "kd": 44,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "create a zoom meeting without an account",
+   "volume": 20,
+   "kd": 17,
+   "intent": "transactional",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how much does a zoom pro account cost",
+   "volume": 20,
+   "kd": 54,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "uga zoom account",
+   "volume": 20,
+   "kd": 2,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "unlock zoom account",
+   "volume": 20,
+   "kd": 1,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "account consolidation zoom",
+   "volume": 20,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "can you record zoom meeting with free account",
+   "volume": 20,
+   "kd": 10,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to get a zoom account for free",
+   "volume": 20,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom upgrade account",
+   "volume": 20,
+   "kd": 0,
+   "intent": "transactional",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom activate account",
+   "volume": 20,
+   "kd": 16,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom room account",
+   "volume": 20,
+   "kd": 52,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "upgrade my zoom account",
+   "volume": 20,
+   "kd": 19,
+   "intent": "transactional",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "licensed zoom account",
+   "volume": 20,
+   "kd": 28,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account number",
+   "volume": 20,
+   "kd": 44,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom without an account",
+   "volume": 20,
+   "kd": 27,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom account upgrade",
+   "volume": 20,
+   "kd": 19,
+   "intent": "transactional",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "duke zoom account",
+   "volume": 20,
+   "kd": 29,
+   "intent": "navigational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "how to use zoom without an account",
+   "volume": 20,
+   "kd": 53,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "upgrading my zoom account",
+   "volume": 20,
+   "kd": 19,
+   "intent": "informational",
+   "source": "suggestions:zoom account"
+  },
+  {
+   "keyword": "zoom admin",
+   "volume": 4400,
+   "kd": 27,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin login",
+   "volume": 1900,
+   "kd": 44,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin portal",
+   "volume": 1000,
+   "kd": 38,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin console",
+   "volume": 320,
+   "kd": 15,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "admin zoom",
+   "volume": 320,
+   "kd": 16,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin center",
+   "volume": 210,
+   "kd": 33,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin portal login",
+   "volume": 70,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin download",
+   "volume": 70,
+   "kd": 47,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "admin zoom login",
+   "volume": 70,
+   "kd": 33,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin dashboard",
+   "volume": 50,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin panel",
+   "volume": 50,
+   "kd": 24,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom login admin",
+   "volume": 50,
+   "kd": 47,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom it admin download",
+   "volume": 40,
+   "kd": 0,
+   "intent": "transactional",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom rooms admin",
+   "volume": 40,
+   "kd": 16,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom phone admin",
+   "volume": 40,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom room admin",
+   "volume": 40,
+   "kd": 10,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom for it admin",
+   "volume": 30,
+   "kd": 36,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin portal url",
+   "volume": 30,
+   "kd": 19,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin settings",
+   "volume": 30,
+   "kd": 22,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin roles",
+   "volume": 20,
+   "kd": 31,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom portal admin",
+   "volume": 20,
+   "kd": 32,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin role",
+   "volume": 20,
+   "kd": 25,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin console login",
+   "volume": 20,
+   "kd": 39,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "how to make someone an admin on zoom",
+   "volume": 20,
+   "kd": 12,
+   "intent": "informational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "how-to make someone an admin on zoom",
+   "volume": 20,
+   "kd": 12,
+   "intent": "informational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin training",
+   "volume": 20,
+   "kd": 40,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin page",
+   "volume": 20,
+   "kd": 17,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom phone admin login",
+   "volume": 20,
+   "kd": 31,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom billing",
+   "volume": 320,
+   "kd": 42,
+   "intent": "commercial",
+   "source": "suggestions:zoom billing"
+  },
+  {
+   "keyword": "zoom us billing",
+   "volume": 260,
+   "kd": 42,
+   "intent": "navigational",
+   "source": "suggestions:zoom billing"
+  },
+  {
+   "keyword": "zoom billing login",
+   "volume": 70,
+   "kd": 48,
+   "intent": "navigational",
+   "source": "suggestions:zoom billing"
+  },
+  {
+   "keyword": "zoom care billing",
+   "volume": 40,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom billing"
+  },
+  {
+   "keyword": "zoom billing phone number",
+   "volume": 30,
+   "kd": 38,
+   "intent": "navigational",
+   "source": "suggestions:zoom billing"
+  },
+  {
+   "keyword": "zoom billing portal",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom billing"
+  },
+  {
+   "keyword": "billing zoom",
+   "volume": 20,
+   "kd": 42,
+   "intent": "navigational",
+   "source": "suggestions:zoom billing"
+  },
+  {
+   "keyword": "zoom us billing payment",
+   "volume": 20,
+   "kd": 30,
+   "intent": "navigational",
+   "source": "suggestions:zoom billing"
+  },
+  {
+   "keyword": "zoom room license",
+   "volume": 720,
+   "kd": 35,
+   "intent": "informational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom rooms license",
+   "volume": 720,
+   "kd": 19,
+   "intent": "navigational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom pro license",
+   "volume": 720,
+   "kd": 40,
+   "intent": "transactional",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom webinar license",
+   "volume": 480,
+   "kd": 54,
+   "intent": "informational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom webinars license",
+   "volume": 480,
+   "kd": 53,
+   "intent": "navigational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom phone license",
+   "volume": 260,
+   "kd": 26,
+   "intent": "informational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom license cost",
+   "volume": 260,
+   "kd": 22,
+   "intent": "commercial",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom license costs",
+   "volume": 260,
+   "kd": 22,
+   "intent": "commercial",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom workplace pro license",
+   "volume": 170,
+   "kd": 21,
+   "intent": "transactional",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom for healthcare license",
+   "volume": 170,
+   "kd": 21,
+   "intent": "transactional",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom large meeting license",
+   "volume": 90,
+   "kd": 39,
+   "intent": "navigational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom meeting license",
+   "volume": 70,
+   "kd": 49,
+   "intent": "informational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom meetings license",
+   "volume": 70,
+   "kd": 49,
+   "intent": "informational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "how much is a zoom license",
+   "volume": 70,
+   "kd": 30,
+   "intent": "informational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom events license",
+   "volume": 70,
+   "kd": 31,
+   "intent": "informational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom business license",
+   "volume": 70,
+   "kd": 22,
+   "intent": "commercial",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom event license",
+   "volume": 70,
+   "kd": 16,
+   "intent": "informational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "man with suspended license zoom call",
+   "volume": 70,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom phone basic license",
+   "volume": 70,
+   "kd": 33,
+   "intent": "informational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "mazda license plate frame zoom zoom",
+   "volume": 50,
+   "kd": 0,
+   "intent": "transactional",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom pro license cost",
+   "volume": 50,
+   "kd": 16,
+   "intent": "commercial",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "mazda zoom zoom license plate frame",
+   "volume": 50,
+   "kd": 0,
+   "intent": "transactional",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom zoom license plate frame",
+   "volume": 50,
+   "kd": 3,
+   "intent": "transactional",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom-zoom license plate frame",
+   "volume": 50,
+   "kd": 3,
+   "intent": "transactional",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom room license cost",
+   "volume": 50,
+   "kd": 30,
+   "intent": "informational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom workplace business license",
+   "volume": 50,
+   "kd": 22,
+   "intent": "informational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "mazda license plate frame zoom-zoom",
+   "volume": 50,
+   "kd": 0,
+   "intent": "transactional",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom enterprise license",
+   "volume": 40,
+   "kd": 22,
+   "intent": "transactional",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom crc license",
+   "volume": 40,
+   "kd": 13,
+   "intent": "navigational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom webinar license cost",
+   "volume": 40,
+   "kd": 34,
+   "intent": "commercial",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom webinar license costs",
+   "volume": 40,
+   "kd": 31,
+   "intent": "commercial",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom phone pro license",
+   "volume": 40,
+   "kd": 48,
+   "intent": "transactional",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom license price",
+   "volume": 40,
+   "kd": 0,
+   "intent": "commercial",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom workplace license",
+   "volume": 40,
+   "kd": 32,
+   "intent": "informational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "how much does a zoom license cost",
+   "volume": 30,
+   "kd": 15,
+   "intent": "informational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom contact center license",
+   "volume": 20,
+   "kd": 14,
+   "intent": "navigational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom conference room connector license",
+   "volume": 20,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom license user",
+   "volume": 20,
+   "kd": 38,
+   "intent": "navigational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom court suspended license",
+   "volume": 20,
+   "kd": 5,
+   "intent": "informational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom education license",
+   "volume": 20,
+   "kd": 18,
+   "intent": "commercial",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom scheduler license",
+   "volume": 20,
+   "kd": 15,
+   "intent": "transactional",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom webinar 500 license",
+   "volume": 20,
+   "kd": 53,
+   "intent": "informational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom business license cost",
+   "volume": 20,
+   "kd": 18,
+   "intent": "commercial",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom translated captions license",
+   "volume": 20,
+   "kd": 11,
+   "intent": "informational",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom power pack license",
+   "volume": 20,
+   "kd": 2,
+   "intent": "commercial",
+   "source": "suggestions:zoom license"
+  },
+  {
+   "keyword": "zoom licensed user",
+   "volume": 20,
+   "kd": 17,
+   "intent": "navigational",
+   "source": "suggestions:zoom licensed user"
+  },
+  {
+   "keyword": "zoom pro subscription",
+   "volume": 1600,
+   "kd": 31,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom subscription costs",
+   "volume": 720,
+   "kd": 33,
+   "intent": "commercial",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom subscription cost",
+   "volume": 720,
+   "kd": 33,
+   "intent": "commercial",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom monthly subscription",
+   "volume": 590,
+   "kd": 48,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "how much is a zoom subscription",
+   "volume": 320,
+   "kd": 28,
+   "intent": "informational",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom subscription plans",
+   "volume": 210,
+   "kd": 16,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "how much is zoom subscription",
+   "volume": 210,
+   "kd": 28,
+   "intent": "informational",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom annual subscription",
+   "volume": 170,
+   "kd": 18,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom yearly subscription",
+   "volume": 140,
+   "kd": 27,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom pro monthly subscription",
+   "volume": 140,
+   "kd": 19,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom subscription prices",
+   "volume": 140,
+   "kd": 19,
+   "intent": "commercial",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom subscription price",
+   "volume": 140,
+   "kd": 19,
+   "intent": "commercial",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom workplace subscription",
+   "volume": 140,
+   "kd": 44,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom rooms subscription",
+   "volume": 110,
+   "kd": 32,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom room subscription",
+   "volume": 110,
+   "kd": 28,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom workplace pro annual subscription",
+   "volume": 90,
+   "kd": 16,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "cost of zoom subscription",
+   "volume": 90,
+   "kd": 31,
+   "intent": "commercial",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom workplace pro monthly subscription",
+   "volume": 70,
+   "kd": 35,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom tan cancel subscription",
+   "volume": 70,
+   "kd": 5,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom pro subscription cost",
+   "volume": 70,
+   "kd": 12,
+   "intent": "commercial",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "cancel zoom tan subscription",
+   "volume": 70,
+   "kd": 5,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "how to cancel zoom subscription on iphone",
+   "volume": 50,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom webinar subscription",
+   "volume": 50,
+   "kd": 56,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom monthly subscription price",
+   "volume": 40,
+   "kd": 19,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom subscription options",
+   "volume": 40,
+   "kd": 0,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom meet subscription",
+   "volume": 40,
+   "kd": 0,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom meeting subscription",
+   "volume": 40,
+   "kd": 0,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "annual zoom subscription",
+   "volume": 30,
+   "kd": 21,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "how to cancel zoom subscription on phone",
+   "volume": 30,
+   "kd": 1,
+   "intent": "informational",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "cost for zoom subscription",
+   "volume": 20,
+   "kd": 33,
+   "intent": "commercial",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom info subscription price",
+   "volume": 20,
+   "kd": 22,
+   "intent": "commercial",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "legal zoom cancel subscription",
+   "volume": 20,
+   "kd": 0,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "how much is a subscription to zoom",
+   "volume": 20,
+   "kd": 28,
+   "intent": "informational",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "legal zoom subscription",
+   "volume": 20,
+   "kd": 30,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "monthly zoom subscription",
+   "volume": 20,
+   "kd": 48,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom meeting subscription price",
+   "volume": 20,
+   "kd": 13,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom business subscription",
+   "volume": 20,
+   "kd": 34,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom paid subscription",
+   "volume": 20,
+   "kd": 28,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom master subscription agreement",
+   "volume": 20,
+   "kd": 35,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom subscription discount",
+   "volume": 20,
+   "kd": 20,
+   "intent": "transactional",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "what is the cost of zoom subscription",
+   "volume": 20,
+   "kd": 60,
+   "intent": "informational",
+   "source": "suggestions:zoom subscription"
+  },
+  {
+   "keyword": "zoom meeting user guide",
+   "volume": 140,
+   "kd": 32,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom h1 user manual",
+   "volume": 140,
+   "kd": 1,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom meetings user guide",
+   "volume": 140,
+   "kd": 32,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom h4n user manual",
+   "volume": 110,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom h6 user manual",
+   "volume": 110,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom user management",
+   "volume": 90,
+   "kd": 48,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom h5 user manual",
+   "volume": 90,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom h2n user manual",
+   "volume": 90,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom user interface",
+   "volume": 70,
+   "kd": 49,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom user guide pdf",
+   "volume": 70,
+   "kd": 11,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom r8 user manual",
+   "volume": 70,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom h4 user manual",
+   "volume": 50,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom r16 user manual",
+   "volume": 50,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom r24 user manual",
+   "volume": 40,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "where is user management in zoom",
+   "volume": 40,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom user guide",
+   "volume": 40,
+   "kd": 29,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom q2n user manual",
+   "volume": 40,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom 505 user manual",
+   "volume": 30,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom room user guide",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "user management zoom",
+   "volume": 30,
+   "kd": 48,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom rooms user guide",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom user api",
+   "volume": 20,
+   "kd": 33,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom phone user guide",
+   "volume": 20,
+   "kd": 18,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom h1 user manual pdf",
+   "volume": 20,
+   "kd": 5,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom authenticated users",
+   "volume": 390,
+   "kd": 9,
+   "intent": "navigational",
+   "source": "suggestions:zoom users"
+  },
+  {
+   "keyword": "users username documents zoom",
+   "volume": 50,
+   "kd": 8,
+   "intent": "navigational",
+   "source": "suggestions:zoom users"
+  },
+  {
+   "keyword": "users/ username /documents/zoom",
+   "volume": 50,
+   "kd": 8,
+   "intent": "navigational",
+   "source": "suggestions:zoom users"
+  },
+  {
+   "keyword": "zoom users",
+   "volume": 40,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom users"
+  },
+  {
+   "keyword": "zoom users guide",
+   "volume": 40,
+   "kd": 26,
+   "intent": "navigational",
+   "source": "suggestions:zoom users"
+  },
+  {
+   "keyword": "install zoom for all users",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom users"
+  },
+  {
+   "keyword": "managing users zoom",
+   "volume": 20,
+   "kd": 48,
+   "intent": "navigational",
+   "source": "suggestions:zoom users"
+  },
+  {
+   "keyword": "zoom coupon code for existing users",
+   "volume": 20,
+   "kd": 0,
+   "intent": "commercial",
+   "source": "suggestions:zoom users"
+  },
+  {
+   "keyword": "zoom users api",
+   "volume": 20,
+   "kd": 35,
+   "intent": "navigational",
+   "source": "suggestions:zoom users"
+  },
+  {
+   "keyword": "zoom only authenticated users can join",
+   "volume": 20,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom users"
+  },
+  {
+   "keyword": "zoom install for all users",
+   "volume": 20,
+   "kd": 19,
+   "intent": "navigational",
+   "source": "suggestions:zoom users"
+  },
+  {
+   "keyword": "share zoom recording with external users",
+   "volume": 20,
+   "kd": 49,
+   "intent": "transactional",
+   "source": "suggestions:zoom users"
+  }
+ ]
+}
