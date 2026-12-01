@@ -52,12 +52,13 @@
 
 <h2>Licenses that aren't user seats</h2>
 <p>The steps above are for the Meetings or Zoom Workplace licenses assigned to people. Your plan may carry other quantities, and each one is counted on its own.</p>
-<p>Add-ons are the common case. Webinar, Large Meeting, Zoom Phone and similar licenses are assigned per user, and each has its own purchased and assigned counts. Run the same comparison for every add-on you pay for: how many you bought, how many are assigned, and whether the people holding them still use them.</p>
+<p>Add-ons are the common case. Webinar and Large Meeting licenses are assigned per user, and each has its own purchased and assigned counts. Run the same comparison for every add-on you pay for: how many you bought, how many are assigned, and whether the people holding them still use them.</p>
 
 <h3>Removing a Zoom Rooms license</h3>
-<p>A Zoom Rooms license belongs to a room, not a person. Zoom Rooms is a separate plan on the account with its own count, and Zoom doesn't allow a Zoom Room to be changed to a free user type. So there's nothing to downgrade the way you would a user. Removing a Zoom Rooms license is a change to that plan's quantity, not something you do in the user list. Check that the room is out of use before you ask for it.</p>
+<p>A Zoom Rooms license belongs to a room, not a person. Zoom Rooms is a separate plan on the account with its own count, and Zoom doesn't allow a Zoom Room to be changed to a free user type. So there's nothing to downgrade the way you would a user. Compare that plan's purchased count with the rooms still in use, the way you would for an add-on. Check that the room is out of use before you ask for it.</p>
 
 <h2>Making the renewal count a routine</h2>
-<p>None of this is hard to do once. What goes wrong is the calendar: the count gets done the week of renewal, there's no time to warn anyone, and last year's quantity renews untouched. Put three dates in your calendar instead. At 60 days, recount. At 30 days, warn people and downgrade. A week before, confirm the quantity in Billing or with your account manager.</p>
+<p>None of this is hard to do once. What goes wrong is the calendar: the count gets done the week of renewal, there's no time to warn anyone, and last year's quantity renews untouched.</p>
+<p>Put three dates in your calendar instead. At 60 days, recount. At 30 days, warn people and downgrade. A week before, confirm the quantity in Billing or with your account manager.</p>
 <p>Between renewals, compare purchased and assigned licenses once a month. If the gap is growing, give those seats to new starters before anyone buys more.</p>
 <p><a href="{{ route('home') }}">SeatTrim</a> keeps that count for you. It scans your Zoom account every night and shows purchased, assigned and unassigned seats. Enter your renewal date and it shows the seat count to reduce to, and on a paid plan it emails owners and admins 60, 30 and 7 days before. The reduction itself stays with you, in Zoom Billing. If you only want the starting numbers, the <a href="{{ route('free-audit') }}">free Zoom license audit</a> runs one scan and gives you a report of idle, pending and unassigned Licensed seats.</p>
