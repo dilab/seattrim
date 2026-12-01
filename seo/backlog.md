@@ -65,6 +65,7 @@
 - status: in-review:#2
 - branch: seo/B-004-reduce-zoom-license-quantity
 - claimed: 2026-12-01
+- review: round 1 needs-work 2026-12-01
 - brief:
   intent: informational → how-to; the account owner or billing admin a few weeks before renewal who knows how many seats are in use and wants the bill to match, and has found only forum threads
   must cover: where the license quantity is changed in Billing and who is allowed to change it; when a reduction takes effect (end of the current term, not immediately); what to do with users first so the count fits (downgrade or delete before reducing); working out the number to renew at; what is different on a contract or through a reseller
