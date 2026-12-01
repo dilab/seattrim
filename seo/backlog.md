@@ -62,7 +62,9 @@
 - cluster: renewal
 - score: 0.3 (potential 1 × ease 4 × fit 7)
 - evidence: vol none (topic <20: no Labs or Ads data for the keyword; one PAA has 10/mo and is a never-write topic), KD treated as 50, intent informational (from SERP; no Labs row), top5 median n/a, features: ai_overview, people_also_ask, discussions, big brands in top10: 6, ours: none, pages parsed 0/5 (2 unparsed, both HTTP 403; the rest is forums, Reddit and Facebook)
-- status: claimed:2026-12-01
+- status: in-review:#2
+- branch: seo/B-004-reduce-zoom-license-quantity
+- claimed: 2026-12-01
 - brief:
   intent: informational → how-to; the account owner or billing admin a few weeks before renewal who knows how many seats are in use and wants the bill to match, and has found only forum threads
   must cover: where the license quantity is changed in Billing and who is allowed to change it; when a reduction takes effect (end of the current term, not immediately); what to do with users first so the count fits (downgrade or delete before reducing); working out the number to renew at; what is different on a contract or through a reseller
