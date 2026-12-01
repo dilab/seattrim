@@ -52,6 +52,22 @@ class Blog
                     'Automating the clean-up',
                 ],
             ],
+            'reduce-zoom-license-quantity' => [
+                'title' => 'How to reduce your Zoom license quantity before renewal',
+                'description' => 'The order of operations for a smaller Zoom bill: free the licenses, reduce the quantity in Billing, and know when the change takes effect.',
+                'type' => 'spoke',
+                'published_at' => '2026-12-01',
+                'outline' => [
+                    'The order matters: free the seats, then reduce the quantity',
+                    'Work out the number to renew at',
+                    'Unassign licenses until the count fits',
+                    'Where to reduce the quantity, and who can do it',
+                    'When the reduction takes effect',
+                    'On a contract or through a reseller',
+                    'Licenses that aren\'t user seats',
+                    'Making the renewal count a routine',
+                ],
+            ],
         ];
     }
 

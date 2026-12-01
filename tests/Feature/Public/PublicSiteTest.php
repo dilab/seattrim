@@ -37,6 +37,7 @@ test('public pages render with titles, descriptions and Open Graph tags', functi
     ['blog.show', ['slug' => 'how-to-free-up-zoom-licenses'], 'How to free up Zoom licenses (without cutting anyone off)', 'The safe downgrade checklist'],
     ['blog.show', ['slug' => 'zoom-inactive-users-report-explained'], 'Zoom inactive users report, explained', 'Why last login time misleads'],
     ['blog.show', ['slug' => 'zoom-deactivated-user-still-using-a-license'], 'Zoom deactivated user still using a license? Here is why, and the fix', 'Deactivating removes the license, not the seat'],
+    ['blog.show', ['slug' => 'reduce-zoom-license-quantity'], 'How to reduce your Zoom license quantity before renewal', 'When the reduction takes effect'],
 ]);
 
 test('unknown docs and blog pages are 404', function () {

@@ -381,6 +381,8 @@ Every Zoom claim in `resources/views/public/blog/posts/*` traces to one of these
 | `last_login_time` three-day buffer | §3 above |
 | Pending counted separately in plan usage | §6 above (`plan_base.pending`) |
 | Upcoming Zoom Events block change to Basic (error 300); bundles may refuse (2039) or need their own field (§4) | §7 above |
+| Add-on plans (Webinar, Large Meeting) and Zoom Rooms are separate plan objects with their own purchased/assigned counts | §6 above (`plan_webinar[]`, `plan_large_meeting[]`, `plan_zoom_rooms`) |
+| "A Zoom Room user cannot be changed to a free user type" (error 200); assigning a license fails when the plan has none left (2034 / 2038) | §7 and §8 above |
 
 **Decision 2026-09-28:** KB0066997 says deactivation removes licenses, so a deactivated user classified
 `deactivated_licensed` is treated as an anomaly, not a headline category. The classifier is unchanged (it only
