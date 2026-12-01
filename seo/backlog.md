@@ -65,7 +65,7 @@
 - status: in-review:#2
 - branch: seo/B-004-reduce-zoom-license-quantity
 - claimed: 2026-12-01
-- review: round 1 needs-work 2026-12-01
+- review: round 2 ready 2026-12-01
 - revised: round 1 2026-12-01 (4/4 applied)
 - brief:
   intent: informational → how-to; the account owner or billing admin a few weeks before renewal who knows how many seats are in use and wants the bill to match, and has found only forum threads
