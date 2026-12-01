@@ -62,7 +62,7 @@
 - cluster: renewal
 - score: 0.3 (potential 1 × ease 4 × fit 7)
 - evidence: vol none (topic <20: no Labs or Ads data for the keyword; one PAA has 10/mo and is a never-write topic), KD treated as 50, intent informational (from SERP; no Labs row), top5 median n/a, features: ai_overview, people_also_ask, discussions, big brands in top10: 6, ours: none, pages parsed 0/5 (2 unparsed, both HTTP 403; the rest is forums, Reddit and Facebook)
-- status: in-review:#2
+- status: done:2026-12-01
 - branch: seo/B-004-reduce-zoom-license-quantity
 - claimed: 2026-12-01
 - review: round 2 ready 2026-12-01
