@@ -15,7 +15,7 @@
         @if ($post['type'] === 'spoke')
             <p>{{ __('Part of the guide') }} <a href="{{ route('blog.show', 'how-to-free-up-zoom-licenses') }}">{{ __('How to free up Zoom licenses') }}</a>.</p>
         @else
-            <p>{{ __('Read next:') }} <a href="{{ route('blog.show', 'zoom-inactive-users-report-explained') }}">{{ __('Zoom inactive users report, explained') }}</a> · <a href="{{ route('blog.show', 'zoom-deactivated-user-still-using-a-license') }}">{{ __('Deactivated user still using a license') }}</a></p>
+            <p>{{ __('Read next:') }} <a href="{{ route('blog.show', 'zoom-inactive-users-report-explained') }}">{{ __('Zoom inactive users report, explained') }}</a> · <a href="{{ route('blog.show', 'zoom-deactivated-user-still-using-a-license') }}">{{ __('Deactivated user still using a license') }}</a> · <a href="{{ route('blog.show', 'reduce-zoom-license-quantity') }}">{{ __('Reduce your license quantity before renewal') }}</a></p>
         @endif
         <p><a href="{{ route('free-audit') }}">↳ {{ __('Run a free Zoom license audit') }}</a></p>
     </article>
