@@ -32,7 +32,7 @@
     <li><strong>Run the Inactive Hosts report.</strong> Run it for everyone who is left, one month at a time, under <strong>Account Management → Reports → Usage Reports</strong>.</li>
 </ol>
 <p><img src="{{ asset('images/blog/how-to-free-up-zoom-licenses/steps.webp') }}" alt="Four checks in the web portal: compare purchased and assigned, filter for Pending, filter for Deactivated, run the Inactive Hosts report." width="1600" height="900" loading="lazy" decoding="async" class="w-full rounded-2xl"></p>
-<p>The user list also shows a last login time, and it's the column most people sort by first. Treat it as a second signal, not the answer: Zoom adds a buffer of a few days to it, and signing in isn't hosting. On a larger account, export the user list to CSV from the same page, export each month's report, and match them on email address in a spreadsheet.</p>
+<p>The exported user list includes a last login time, and it's the column most people sort by first. Treat it as a second signal, not the answer: Zoom adds a buffer of a few days to it, and signing in isn't hosting. On a larger account, export the user list to CSV from the same page, export each month's report, and match them on email address in a spreadsheet.</p>
 
 <h3>How to check which Zoom license you have</h3>
 <p>There are two answers, and admins usually need both. For the account, the plan and its license quantity are in the billing part of the portal, under <strong>Plan Management</strong> or <strong>Account Management → Billing</strong> depending on your account. You need to be the owner, an admin, or have a role with billing permissions to see it.</p>
@@ -91,6 +91,7 @@
     <li>Reduce the license quantity in billing <em>before</em> the renewal date, or tell your Zoom account manager the number if you're on a contract.</li>
 </ol>
 <p>Start at least 30 days before renewal. Warnings, replies and contract changes all take time, and a reduction you make the day after renewal waits a whole term. <a href="{{ route('blog.show', 'reduce-zoom-license-quantity') }}">How to reduce your Zoom license quantity</a> goes through the last step in detail, including contracts and resellers.</p>
+<p>To stop Zoom's automatic payment altogether, you cancel the plan rather than lower the seat count. An owner, an admin, or someone with a billing role clicks their profile picture, opens <strong>Plans and billing → Cancel Plan</strong>, and confirms. Zoom's help center says "Your cancellation becomes effective on your next renewal date", and the plan stays active until the end of the current billing term. Plans bought on a sales quote go through your Account Executive or Zoom Support, and plans bought from a reseller or an app store can't be canceled this way.</p>
 
 <h2>Doing this every month instead of once a year</h2>
 <p>All of the above works by hand. Where it gets hard is keeping up with it: the reports cover a month at a time, bundle and add-on checks are per user, and the list changes every week.</p>
@@ -98,7 +99,7 @@
 <ul>
     <li><strong>When someone leaves.</strong> Deactivate or delete them the same week, and check that their license is back in the unassigned pool.</li>
     <li><strong>Every month.</strong> Compare purchased and assigned licenses, clear old pending invites, and give unassigned seats to new starters before anyone buys more.</li>
-    <li><strong>Every quarter.</strong> Run the Inactive Hosts report for each of the last three months, and take anyone who appears in all three through the downgrade checklist.</li>
+    <li><strong>Every quarter.</strong> Run the Inactive Hosts report for the last three months (<a href="{{ route('blog.show', 'zoom-inactive-users-report-explained') }}">see the report guide</a>) and take anyone idle in all of them through the downgrade checklist.</li>
     <li><strong>60 days before renewal.</strong> Work out the seats-to-keep number and start the renewal steps above.</li>
 </ul>
 <p><a href="{{ route('home') }}">SeatTrim</a> runs these checks every night: it groups unused seats into the categories above, applies the guardrails, and shows your renewal target. You still decide what gets downgraded, and every change can be restored. If you'd like the numbers before deciding anything, the <a href="{{ route('free-audit') }}">free Zoom license audit</a> runs one scan and gives you a report of idle, pending and unassigned Licensed seats.</p>

@@ -225,6 +225,7 @@ Documented error codes to map explicitly (all HTTP 400 unless noted):
 | Code | Meaning (doc text, abbreviated) | SeatTrim handling |
 | --- | --- | --- |
 | 200 | "A Zoom Room user cannot be changed to a free user type" / other admin-only fields | Skip, reason from message; flag `is_room` |
+| Stop auto payment = cancel plan: profile picture → Plans and billing → Cancel Plan; owner, admin or custom role with billing privileges; "Your cancellation becomes effective on your next renewal date"; active "until the end of your current billing term"; sales quote → Account Executive or Zoom Support; reseller / Google Play / App Store purchases excluded (checked 2026-12-02) | Zoom KB0066687 "Canceling your Zoom subscription" https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066687 |
 | 300 | "You cannot change the user type to 'Basic' because this user has an upcoming Zoom Events scheduled." / "You can't change the type or plan_united_type or zoom_one_type at the same time." / "…because you are having Zoom One as your basic plan type." | Zoom Events: fail with message. On a bundled user otherwise: fall back to turning the bundle off through its own field (§4) |
 | 1001 (404) | User does not exist | Mark member removed, skip |
 | 1108 | "Permission requirements to change the user type of this user were not met." | Fail with message (installer's role lacks permission) |
