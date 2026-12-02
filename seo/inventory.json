@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "root": "seattrim",
   "articles_glob": "resources/views/public/blog/posts/*.blade.php",
   "sitemap": null,
@@ -58,6 +58,39 @@
         "author": "xuding",
         "subject": "Licenses: downgrade Zoom Workplace/United bundle users instead of protecting them",
         "by_agent": false
+      }
+    },
+    {
+      "path": "/blog/reduce-zoom-license-quantity",
+      "file": "resources/views/public/blog/posts/reduce-zoom-license-quantity.blade.php",
+      "source": "articles",
+      "partial": {
+        "route": "blog.show",
+        "wrapper": "resources/views/public/blog/show.blade.php",
+        "registry": "app/Support/Blog.php"
+      },
+      "in_sitemap": false,
+      "title": "How to reduce your Zoom license quantity before renewal",
+      "description": "The order of operations for a smaller Zoom bill: free the licenses, reduce the quantity in Billing, and know when the change takes effect.",
+      "h1": "How to reduce your Zoom license quantity before renewal",
+      "h2s": [
+        "The order matters: free the seats, then reduce the quantity",
+        "Work out the number to renew at",
+        "Unassign licenses until the count fits",
+        "Where to reduce the quantity, and who can do it",
+        "When the reduction takes effect",
+        "On a contract or through a reseller",
+        "Licenses that aren't user seats",
+        "Making the renewal count a routine"
+      ],
+      "word_count": 1627,
+      "kind": "article",
+      "images_dir": "public/images/blog/reduce-zoom-license-quantity/",
+      "last_commit": {
+        "date": "2026-12-01",
+        "author": "Ding",
+        "subject": "seo: How to reduce your Zoom license quantity before renewal (#2)",
+        "by_agent": true
       }
     },
     {

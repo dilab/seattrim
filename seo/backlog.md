@@ -6,7 +6,7 @@
 - target: /blog/how-to-free-up-zoom-licenses
 - score: 0.5 (potential 1 × ease 6 × fit 9)
 - evidence: vol none (topic <20: no Labs or Ads data for the keyword or its PAA), KD treated as 50, intent informational (from SERP; no Labs row), top5 median 5078 words (2 pages), features: ai_overview, people_also_ask, big brands in top10: 6, ours: none, pages parsed 2/5 (1 unparsed; the rest of the top 10 is Zoom's community forum and Reddit)
-- status: open
+- status: claimed:2026-12-02
 - brief:
   intent: informational → how-to; a Zoom admin who has run out of Licensed seats or has a renewal coming, has looked at User Management and cannot tell which seats are safe to take back
   must cover: why seats go unused (slow offboarding, over-provisioning, add-on waste); how to track usage in the portal (last login, usage reports, CSV export); how to identify inactive users; how to reclaim the seats; doing it on a schedule
