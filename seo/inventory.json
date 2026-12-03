@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "root": "seattrim",
   "articles_glob": "resources/views/public/blog/posts/*.blade.php",
   "sitemap": null,
@@ -43,21 +43,23 @@
       "h1": "How to free up Zoom licenses (without cutting anyone off)",
       "h2s": [
         "Where Zoom seats go to waste",
+        "Checking seat usage in the Zoom portal",
         "Why downgrading doesn't lower the bill until renewal",
         "The safe downgrade checklist",
         "Reading the inactive hosts report",
         "Deactivated users and the seats they leave behind",
+        "When Zoom won't assign a license that looks free",
         "Right-sizing at renewal: the one number that matters",
         "Doing this every month instead of once a year"
       ],
-      "word_count": 1315,
+      "word_count": 2167,
       "kind": "article",
       "images_dir": "public/images/blog/how-to-free-up-zoom-licenses/",
       "last_commit": {
-        "date": "2026-10-13",
-        "author": "xuding",
-        "subject": "Licenses: downgrade Zoom Workplace/United bundle users instead of protecting them",
-        "by_agent": false
+        "date": "2026-12-03",
+        "author": "Ding",
+        "subject": "seo: refresh /blog/how-to-free-up-zoom-licenses (#3)",
+        "by_agent": true
       }
     },
     {
