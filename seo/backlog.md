@@ -6,7 +6,7 @@
 - target: /blog/how-to-free-up-zoom-licenses
 - score: 0.5 (potential 1 × ease 6 × fit 9)
 - evidence: vol none (topic <20: no Labs or Ads data for the keyword or its PAA), KD treated as 50, intent informational (from SERP; no Labs row), top5 median 5078 words (2 pages), features: ai_overview, people_also_ask, big brands in top10: 6, ours: none, pages parsed 2/5 (1 unparsed; the rest of the top 10 is Zoom's community forum and Reddit)
-- status: in-review:#3
+- status: done:2026-12-03
 - branch: seo/B-001-blog/how-to-free-up-zoom-licenses
 - claimed: 2026-12-02
 - review: round 2 escalate 2026-12-03
