@@ -383,6 +383,7 @@ Every Zoom claim in `resources/views/public/blog/posts/*` traces to one of these
 | Upcoming Zoom Events block change to Basic (error 300); bundles may refuse (2039) or need their own field (§4) | §7 above |
 | Add-on plans (Webinar, Large Meeting) and Zoom Rooms are separate plan objects with their own purchased/assigned counts | §6 above (`plan_webinar[]`, `plan_large_meeting[]`, `plan_zoom_rooms`) |
 | "A Zoom Room user cannot be changed to a free user type" (error 200); assigning a license fails when the plan has none left (2034 / 2038) | §7 and §8 above |
+| Stop auto payment = cancel plan: profile picture → Plans and billing → Cancel Plan; owner, admin or custom role with billing privileges; "Your cancellation becomes effective on your next renewal date"; active "until the end of your current billing term"; sales quote → Account Executive or Zoom Support; reseller / Google Play / App Store purchases excluded (checked 2026-12-02) | Zoom KB0066687 "Canceling your Zoom subscription" https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066687 |
 
 **Decision 2026-09-28:** KB0066997 says deactivation removes licenses, so a deactivated user classified
 `deactivated_licensed` is treated as an anomaly, not a headline category. The classifier is unchanged (it only
