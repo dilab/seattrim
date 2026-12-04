@@ -29,7 +29,7 @@
 - target: /blog/zoom-inactive-users-report-explained
 - score: 0.5 (potential 1 × ease 6 × fit 9)
 - evidence: vol none (topic <20: no Labs or Ads data for the keyword or its PAA), KD treated as 50, intent informational (from SERP; no Labs row), top5 median 900 words (3 pages, one off-topic), features: ai_overview, people_also_ask, big brands in top10: 7, ours: 8, pages parsed 3/5 (2 fetched, 1 parsed; the rest is Zoom's forums and YouTube); page is 918 words, under the 1200 floor
-- status: in-review:#4
+- status: done:2026-12-04
 - branch: seo/B-002-blog/zoom-inactive-users-report-explained
 - claimed: 2026-12-04
 - review: round 2 ready 2026-12-04
