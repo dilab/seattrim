@@ -32,7 +32,7 @@
 - status: in-review:#4
 - branch: seo/B-002-blog/zoom-inactive-users-report-explained
 - claimed: 2026-12-04
-- review: round 1 needs-work 2026-12-04
+- review: round 2 ready 2026-12-04
 - revised: round 1 2026-12-04 (1/1 applied)
 - brief:
   intent: informational → how-to; a Zoom admin asked for a list of who is not using their license, who has found Reports in the portal and is unsure which report answers the question
