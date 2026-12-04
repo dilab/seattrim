@@ -36,8 +36,8 @@
 <p>The <strong>By meetings/webinars</strong> view lists the same period one meeting at a time, most recent first, with the host, start and end time and duration. Use it when the question is about a particular meeting, not about a license.</p>
 
 <h3>Exporting, and the report queue</h3>
-<p>The <strong>Export</strong> button on the By hosts view gives you the list for the selected range as a CSV file. That file is what you need for the month-by-month comparison in the next section.</p>
-<p>For more detail on one host, click their email to see their meetings in the range. From there, <strong>Export as CSV File</strong> downloads them, and <strong>Generate details report</strong> prepares a fuller file. Zoom then sends you to the <strong>Report Queue</strong> tab, where you can <strong>Download</strong> the CSV or <strong>Delete</strong> it. Zoom doesn't say how long a queued report is kept, so download it when it's ready.</p>
+<p>The <strong>Export</strong> button on the By hosts view gives you the list for the selected range as a CSV file. Keep it next to the Inactive Hosts exports: the next section compares those month by month, and this file shows what the people who drop out actually hosted.</p>
+<p>For more detail on one host, click their email to see their meetings in the range. From there, <strong>Export as CSV File</strong> downloads them, and <strong>Generate details report</strong> queues a report instead: Zoom sends you to the <strong>Report Queue</strong> tab, where you can <strong>Download</strong> the CSV or <strong>Delete</strong> it. Zoom doesn't say how long a queued report is kept, so download it when it's ready.</p>
 
 <h2>Limits: one month per report, six months of history</h2>
 <p>Two limits shape how you use the report. They're stated plainly in Zoom's API documentation, and the portal works the same way:</p>
