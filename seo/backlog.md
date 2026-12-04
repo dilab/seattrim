@@ -32,6 +32,7 @@
 - status: in-review:#4
 - branch: seo/B-002-blog/zoom-inactive-users-report-explained
 - claimed: 2026-12-04
+- review: round 1 needs-work 2026-12-04
 - brief:
   intent: informational → how-to; a Zoom admin asked for a list of who is not using their license, who has found Reports in the portal and is unsure which report answers the question
   must cover: who can access reports and where they are in the portal (Admin center vs My account); generating the Active Hosts report step by step, by host and by meeting; exporting the report and the report queue; which other usage and user-activity reports exist and what each is for
