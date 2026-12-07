@@ -86,3 +86,76 @@
   avoid: definition intro; Zoom prices or discounts unless quoted from a dated Zoom page; "How to get rid of 40 minute Zoom limit?" (never-write: ways around licensing); "How to reduce data usage in a Zoom meeting?" (off-subject); plan usage on non-master accounts (unverified); any claim that downgrading lowers the bill by itself
   sources: none parsed; use Zoom's help center billing articles, cited in the article
   serp_context: seo/data/serp/2026-11-30/reduce-zoom-license-quantity.json
+
+### [B-005] write: zoom license types
+- type: write
+- cluster: reclaim-licenses
+- also_targets: zoom license (vol 590, kd 49)
+- score: 3.8 (potential 7 × ease 6 × fit 9)
+- evidence: vol 90/mo (topic 1110: kw + 1 PAA with data (10) + 8 variants (420) + folded "zoom license" (590)), KD 28, intent informational, top5 median 2056 words (3 pages), features: ai_overview, people_also_ask, big brands in top10: 3, ours: none, pages parsed 3/5 for this keyword plus 2 from the "zoom license" SERP (6 of the top 9 were unresolved Google redirects or forums). "zoom license" was folded in because one page with one h1 answers both; no second item
+- status: open
+- brief:
+  intent: informational → guide; a Zoom admin or the person who pays for the account, trying to work out which kinds of license exist and which one a given user needs, usually before buying seats or before deciding who can drop to Basic
+  must cover: Basic (free) and what it includes; Pro; Business and Business Plus; Enterprise; add-on licenses (Large Meeting, Webinar, Zoom Rooms, Zoom Phone); monthly versus annual billing
+  must answer: What is a Zoom license? | Is Zoom only free for 40 minutes? | Can I buy Zoom for 1 month only? | Why is Zoom asking me to pay?
+  angle: Every page in the top 10 is a price sheet organised by plan, written for a buyer. None explains licenses the way an admin sees them in User Management: the account has a plan, each user has a type (Basic or Licensed), and add-on licenses are assigned per user on top. Write that page, with the plan names as context and no prices, and end on which users need Licensed at all. That is the question the price sheets never ask.
+  format: guide, 1650–2200 words
+  images: hero, compare, steps, quote
+  internal links: /blog/how-to-free-up-zoom-licenses, /blog/reduce-zoom-license-quantity, /zoom-license-audit
+  avoid: definition intro; every Zoom price, per-seat cost or discount (never-write); plan limits that have no row in docs/zoom-api-notes.md §15; ways around the 40-minute limit (state the limit only if sourced); the downgrade checklist the hub owns; competitor or "alternatives" sections; Zoom AI Companion pricing
+  sources: https://projectmanagers.net/zoom-pricing/, https://www.aimadefor.com/blog/zoom-pricing-2026/, https://minuteslink.com/blog/zoom-pricing-in-2025, https://thinkmovesolutions.com/pricing-for-zoom/, https://msudenver.teamdynamix.com/TDClient/2313/Portal/KB/Article/153975/What-is-Zoom (for structure and questions only; facts come from Zoom's help center)
+  serp_context: seo/data/serp/2026-12-07/zoom-license-types.json (folded keyword: seo/data/serp/2026-12-07/zoom-license.json)
+
+### [B-006] write: zoom basic license
+- type: write
+- cluster: reclaim-licenses
+- score: 1.8 (potential 5 × ease 4 × fit 9)
+- evidence: vol 140/mo (topic 430: kw + 1 PAA with data (10) + 3 variants (280)), KD 41 (the 2026-11-30 pool had 27), intent informational, top5 median n/a, features: ai_overview, people_also_ask, big brands in top10: 5, ours: none, pages parsed 0/5 (the one resolved article is behind a university login; the rest is Reddit, YouTube, Zoom's forum and unresolved redirects, so must cover comes from titles and PAA). Not in the score: zylo.com ranks 9 for "zoom basic plan" (9,900/mo, KD 44), which this page would also answer
+- status: open
+- brief:
+  intent: informational → guide; an admin about to move someone from Licensed to Basic (or a user who just was) who wants to know what a Basic user can still do
+  must cover: what a Basic license is and that it is free; what a Basic user can and cannot do compared with Licensed; what changes for a user moved from Licensed to Basic inside a paid account; how to see who is Basic in User Management; how to move a user back to Licensed
+  must answer: Is the basic Zoom account free? | What happens if you go over 40 minutes on Zoom?
+  angle: The results are pricing pages and forum threads that treat Basic as the free tier a consumer signs up for. Nobody describes Basic as a user type inside a paid account, which is what an admin needs before a downgrade: what the person keeps, what they lose, and that it can be reversed. SeatTrim's whole action is this change, so the page can be exact about it.
+  format: guide, 1200–1600 words
+  images: hero, compare, quote
+  internal links: /blog/how-to-free-up-zoom-licenses, /blog/zoom-inactive-users-report-explained, /zoom-license-audit
+  avoid: definition intro; Zoom prices, including the PAA "How much is a Zoom room license?" and "Can I buy Zoom for 1 month only?"; ways around the 40-minute limit; any Basic limit with no row in docs/zoom-api-notes.md §15; implying a downgrade lowers the bill; the downgrade checklist the hub owns
+  sources: none parsed; https://community.zoom.com/t5/Billing-Account-Management/Basic-vs-Pro-License/m-p/116509 (forum thread, for the questions only; facts come from Zoom's help center)
+  serp_context: seo/data/serp/2026-12-07/zoom-basic-license.json
+
+### [B-007] write: how to deactivate zoom account
+- type: write
+- cluster: offboarding
+- score: 1.7 (potential 3 × ease 8 × fit 7)
+- evidence: vol 210/mo (topic 210: kw only; no PAA has data, no variants), KD 13, intent informational, top5 median n/a, features: ai_overview, people_also_ask, big brands in top10: 6, ours: none, pages parsed 0/5 (8 of 9 results were unresolved Google redirects; the titles are YouTube videos and consumer "delete my Zoom account" guides). The SERP reads the query as a person closing their own account, not an admin deactivating a user; the brief serves both and the owner may prefer to drop it
+- status: open
+- brief:
+  intent: informational → how-to; mostly individuals closing their own Zoom account, plus admins who want to switch off a leaver's account without deleting it
+  must cover: deactivating a user as an admin (User Management) versus terminating your own account; what deactivation does to the user's license and sign-in; deactivate versus delete versus unlink; how to reactivate; why the seat stays on the plan afterwards
+  must answer: How do I get back into my Zoom account? | How do I get my Zoom account unlocked?
+  angle: The results all answer "delete my own account" and none separates the two things "deactivate" means in Zoom: an admin switching off a user inside an account, and an owner closing the account. Lead with that split in the first screen, give the admin procedure in full, and give the self-service case one short section that says where Zoom documents it.
+  format: how-to, 1200–1500 words
+  images: hero, steps, compare
+  internal links: /blog/zoom-deactivated-user-still-using-a-license, /blog/how-to-free-up-zoom-licenses, /zoom-license-audit
+  avoid: definition intro; the "deactivated user still Licensed" case the offboarding hub owns (link to it); PATCH-on-deactivated-users and other open items in docs/MARKETPLACE_SUBMISSION.md; data-retention or legal advice; phone-app walkthroughs that are not in Zoom's help center; the PAA "How do I deactivate Zoom mode?" (not about accounts)
+  sources: none parsed (titles only: glitter.io "How to Delete a Zoom Account for Expert Off-Boarding", partitionwizard.com "How to Delete Zoom Account?"); facts come from Zoom's help center
+  serp_context: seo/data/serp/2026-12-07/how-to-deactivate-zoom-account.json
+
+### [B-008] write: how to add users to zoom account
+- type: write
+- cluster: reclaim-licenses
+- score: 1.6 (potential 3 × ease 6 × fit 9)
+- evidence: vol 30/mo (topic 260: kw + 7 variants (230); no PAA has data), KD 26, intent informational, top5 median 291 words (1 page), features: ai_overview, people_also_ask, video, discussions, big brands in top10: 6, ours: none, pages parsed 1/5 (a Mitel integration manual; the rest is Zoom's community forum, so must cover leans on the thread titles)
+- status: open
+- brief:
+  intent: informational → how-to; an account owner or new admin who has to give a colleague access and is not sure whether that needs another paid seat
+  must cover: adding a user in User Management step by step; choosing Basic or Licensed when you add them; what the invited person sees and the pending state until they accept; adding several users at once (CSV import); what to do when no Licensed seat is free
+  must answer: What is the URL for the Zoom admin portal? | How do I manage sub accounts in Zoom?
+  angle: The forum threads behind this query are people who added a user and were surprised by a seat they had to buy, or by an invite that never got accepted. Zoom's own steps stop at "click Add". Write the steps plus the two things they leave out: check for a free Licensed seat first, and a pending invite holds that seat until it is accepted or removed.
+  format: how-to, 1200–1500 words
+  images: hero, steps, quote
+  internal links: /blog/how-to-free-up-zoom-licenses, /blog/reduce-zoom-license-quantity, /zoom-license-audit
+  avoid: definition intro; the PAA "Can two people join a Zoom from the same account?" (sharing one Licensed account is never-write) and "How do I join someone else's Zoom meeting?" (off-subject); sub-account or master-account behaviour with no row in docs/zoom-api-notes.md §15 (answer that question only as far as Zoom's help center goes); seat prices; the pending-invite clean-up the hub owns (link to it)
+  sources: https://www.mitel.com/sites/default/files/s3_imports/Business%20Phone%20Systems/MiVoice%20MX-ONE/8.1/en/online-cpi-html/CPI_DITA/4_GS/57_1531-ANF90143/Topics/Adding_a_new_Zoom_user.html, https://community.zoom.com/meetings-2/how-do-i-give-my-employee-access-to-the-zoom-account-i-have-set-up-for-her-12737 (forum thread, for the questions only; facts come from Zoom's help center)
+  serp_context: seo/data/serp/2026-12-07/how-to-add-users-to-zoom-account.json

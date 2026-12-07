@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-07",
+ "location_code": 2840,
+ "keywords": {
+  "zoom license types": {
+   "ours": null,
+   "our_url": null,
+   "volume": 90,
+   "kd": 28,
+   "top10": [
+    {
+     "rank": 1,
+     "domain": "projectmanagers.net",
+     "url": "https://projectmanagers.net/zoom-pricing/"
+    },
+    {
+     "rank": 2,
+     "domain": "aimadefor.com",
+     "url": "https://www.aimadefor.com/blog/zoom-pricing-2026/"
+    },
+    {
+     "rank": 3,
+     "domain": "minuteslink.com",
+     "url": "https://minuteslink.com/blog/zoom-pricing-in-2025"
+    },
+    {
+     "rank": 4,
+     "domain": "community.zoom.com",
+     "url": null
+    },
+    {
+     "rank": 5,
+     "domain": "whitelabelzoom.com",
+     "url": null
+    },
+    {
+     "rank": 6,
+     "domain": "scribd.com",
+     "url": null
+    },
+    {
+     "rank": 7,
+     "domain": "facebook.com",
+     "url": null
+    },
+    {
+     "rank": 8,
+     "domain": "clickup.com",
+     "url": null
+    },
+    {
+     "rank": 9,
+     "domain": "outmano.com",
+     "url": null
+    }
+   ],
+   "features": {
+    "featured_snippet": false,
+    "featured_snippet_domain": null,
+    "ai_overview": true,
+    "ai_overview_async": false,
+    "ai_overview_sources": [
+     "zoom.us",
+     "google.com",
+     "support.zoom.com"
+    ],
+    "video": false,
+    "knowledge_graph": false,
+    "discussions": false,
+    "people_also_ask": true,
+    "shopping": false,
+    "paid": false
+   }
+  },
+  "zoom basic license": {
+   "ours": null,
+   "our_url": null,
+   "volume": 140,
+   "kd": 41,
+   "top10": [
+    {
+     "rank": 1,
+     "domain": "reddit.com",
+     "url": "https://www.reddit.com/r/Zoom/comments/1ppmekp/anyone_here_using_zoom_workplace_pro_sharing_what/"
+    },
+    {
+     "rank": 2,
+     "domain": "services.northwestern.edu",
+     "url": "https://services.northwestern.edu/TDClient/30/Portal/KB/Edit?ID=1079"
+    },
+    {
+     "rank": 3,
+     "domain": "youtube.com",
+     "url": "https://www.youtube.com/watch?v=m3f9s2NF41U"
+    },
+    {
+     "rank": 4,
+     "domain": "minuteslink.com",
+     "url": null
+    },
+    {
+     "rank": 5,
+     "domain": "zoom.us",
+     "url": null
+    },
+    {
+     "rank": 6,
+     "domain": "community.zoom.com",
+     "url": null
+    },
+    {
+     "rank": 7,
+     "domain": "instagram.com",
+     "url": null
+    },
+    {
+     "rank": 8,
+     "domain": "aimadefor.com",
+     "url": null
+    },
+    {
+     "rank": 9,
+     "domain": "community.zoom.com",
+     "url": null
+    }
+   ],
+   "features": {
+    "featured_snippet": false,
+    "featured_snippet_domain": null,
+    "ai_overview": true,
+    "ai_overview_async": false,
+    "ai_overview_sources": [
+     "zoom.us",
+     "support.zoom.com",
+     "google.com"
+    ],
+    "video": false,
+    "knowledge_graph": false,
+    "discussions": false,
+    "people_also_ask": true,
+    "shopping": false,
+    "paid": false
+   }
+  },
+  "zoom license": {
+   "ours": null,
+   "our_url": null,
+   "volume": 590,
+   "kd": 49,
+   "top10": [
+    {
+     "rank": 1,
+     "domain": "community.zoom.com",
+     "url": "https://community.zoom.com/t5/Billing-Account-Management/Basic-vs-Pro-License/m-p/116509"
+    },
+    {
+     "rank": 2,
+     "domain": "msudenver.teamdynamix.com",
+     "url": "https://msudenver.teamdynamix.com/TDClient/2313/Portal/KB/Article/153975/What-is-Zoom"
+    },
+    {
+     "rank": 3,
+     "domain": "thinkmovesolutions.com",
+     "url": "https://thinkmovesolutions.com/pricing-for-zoom/"
+    },
+    {
+     "rank": 4,
+     "domain": "community.zoom.com",
+     "url": null
+    },
+    {
+     "rank": 5,
+     "domain": "community.zoom.com",
+     "url": null
+    },
+    {
+     "rank": 6,
+     "domain": "starhub.com",
+     "url": null
+    },
+    {
+     "rank": 7,
+     "domain": "berkeley.service-now.com",
+     "url": null
+    }
+   ],
+   "features": {
+    "featured_snippet": false,
+    "featured_snippet_domain": null,
+    "ai_overview": true,
+    "ai_overview_async": false,
+    "ai_overview_sources": [
+     "zoom.us",
+     "google.com",
+     "support.zoom.com"
+    ],
+    "video": true,
+    "knowledge_graph": false,
+    "discussions": false,
+    "people_also_ask": true,
+    "shopping": false,
+    "paid": false
+   }
+  },
+  "how to add users to zoom account": {
+   "ours": null,
+   "our_url": null,
+   "volume": 30,
+   "kd": 26,
+   "top10": [
+    {
+     "rank": 1,
+     "domain": "mitel.com",
+     "url": "https://www.mitel.com/sites/default/files/s3_imports/Business%20Phone%20Systems/MiVoice%20MX-ONE/8.1/en/online-cpi-html/CPI_DITA/4_GS/57_1531-ANF90143/Topics/Adding_a_new_Zoom_user.html"
+    },
+    {
+     "rank": 2,
+     "domain": "community.zoom.com",
+     "url": "https://community.zoom.com/t5/Billing-Account-Management/Zoom-Sub-accounts/m-p/32029"
+    },
+    {
+     "rank": 3,
+     "domain": "community.zoom.com",
+     "url": "https://community.zoom.com/meetings-2/how-do-i-give-my-employee-access-to-the-zoom-account-i-have-set-up-for-her-12737?ampDeviceId=4141bc84-c3df-461f-bc48-572c8b121bc8&ampSessionId=undefined&lang=zh-cn"
+    },
+    {
+     "rank": 4,
+     "domain": "community.zoom.com",
+     "url": null
+    },
+    {
+     "rank": 5,
+     "domain": "community.zoom.com",
+     "url": null
+    },
+    {
+     "rank": 6,
+     "domain": "community.zoom.com",
+     "url": null
+    },
+    {
+     "rank": 7,
+     "domain": "community.zoom.com",
+     "url": null
+    }
+   ],
+   "features": {
+    "featured_snippet": false,
+    "featured_snippet_domain": null,
+    "ai_overview": true,
+    "ai_overview_async": false,
+    "ai_overview_sources": [
+     "support.zoom.com",
+     "www.youtube.com",
+     "google.com"
+    ],
+    "video": true,
+    "knowledge_graph": false,
+    "discussions": true,
+    "people_also_ask": true,
+    "shopping": false,
+    "paid": false
+   }
+  },
+  "how to deactivate zoom account": {
+   "ours": null,
+   "our_url": null,
+   "volume": 210,
+   "kd": 13,
+   "top10": [
+    {
+     "rank": 1,
+     "domain": "community.zoom.com",
+     "url": "https://community.zoom.com/t5/Zoom-Meetings/%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E5%89%8A%E9%99%A4%E3%81%97%E3%81%9F%E3%81%84-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%82%92%E7%B5%82%E4%BA%86-%E8%A7%A3%E7%B4%84-%E6%96%B9%E6%B3%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/m-p/101717"
+    },
+    {
+     "rank": 2,
+     "domain": "youtube.com",
+     "url": null
+    },
+    {
+     "rank": 3,
+     "domain": "glitter.io",
+     "url": null
+    },
+    {
+     "rank": 4,
+     "domain": "youtube.com",
+     "url": null
+    },
+    {
+     "rank": 5,
+     "domain": "youtube.com",
+     "url": null
+    },
+    {
+     "rank": 6,
+     "domain": "partitionwizard.com",
+     "url": null
+    },
+    {
+     "rank": 7,
+     "domain": "youtube.com",
+     "url": null
+    },
+    {
+     "rank": 8,
+     "domain": "reddit.com",
+     "url": null
+    },
+    {
+     "rank": 9,
+     "domain": "tech.hindustantimes.com",
+     "url": null
+    }
+   ],
+   "features": {
+    "featured_snippet": false,
+    "featured_snippet_domain": null,
+    "ai_overview": true,
+    "ai_overview_async": false,
+    "ai_overview_sources": [
+     "support.zoom.com",
+     "google.com"
+    ],
+    "video": false,
+    "knowledge_graph": false,
+    "discussions": false,
+    "people_also_ask": true,
+    "shopping": false,
+    "paid": false
+   }
+  }
+ }
+}
