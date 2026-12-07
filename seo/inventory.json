@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-06",
   "root": "seattrim",
   "articles_glob": "resources/views/public/blog/posts/*.blade.php",
   "sitemap": null,
@@ -140,19 +140,23 @@
       "h2s": [
         "Hosting versus logging in: the metric that matters",
         "Where to find the report in the Zoom admin portal",
+        "Who can open the reports: the account view and your own",
+        "Generating the Active Hosts report, step by step",
         "Limits: one month per report, six months of history",
+        "Other usage and activity reports, and what each is for",
+        "What the report doesn't do",
         "Why last login time misleads",
         "From report to action: thresholds, guardrails and exclusions",
         "Running this every month"
       ],
-      "word_count": 918,
+      "word_count": 1745,
       "kind": "article",
       "images_dir": "public/images/blog/zoom-inactive-users-report-explained/",
       "last_commit": {
-        "date": "2026-10-13",
-        "author": "xuding",
-        "subject": "Licenses: downgrade Zoom Workplace/United bundle users instead of protecting them",
-        "by_agent": false
+        "date": "2026-12-04",
+        "author": "Ding",
+        "subject": "seo: refresh /blog/zoom-inactive-users-report-explained (#4)",
+        "by_agent": true
       }
     },
     {

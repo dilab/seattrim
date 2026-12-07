@@ -17,6 +17,7 @@ SeatTrim is an admin-managed Zoom Marketplace app that finds Licensed seats nobo
 
 ## Competitors
 (none yet — `/seo-agent:keywords` proposes domains here as `- domain (proposed <date>, n shared keywords)`; delete the ones you don't want compared against)
+- zylo.com (proposed 2026-12-07, 3 shared keywords)
 
 ## Never write about ★
 - Anything implying a downgrade lowers the Zoom bill by itself, or a dollar saving "today"; the site's own line is "It never claims you saved money today"

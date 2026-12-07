@@ -1,0 +1,1475 @@
+{
+ "date": "2026-12-07",
+ "budget": 1,
+ "spend": 0.26292,
+ "competitors": [
+  {
+   "domain": "zylo.com",
+   "intersections": 3,
+   "avg_position": 11,
+   "kept": true
+  }
+ ],
+ "competitor_note": "competitors returned 0 rows; serp-competitors fallback returned 15 domains: 6 noise, 8 off-subject (meeting notetakers, scheduling, chat interop, IT reseller, a marketing blog), zylo.com kept (SaaS licence management)",
+ "seeds": {
+  "reclaim-licenses": [
+   "zoom licensed user",
+   "zoom licenses",
+   "remove zoom license"
+  ],
+  "inactive-users": [
+   "zoom inactive users",
+   "zoom usage report",
+   "zoom last login"
+  ],
+  "offboarding": [
+   "zoom deactivate user",
+   "delete zoom user",
+   "remove zoom user"
+  ],
+  "renewal": [
+   "zoom renewal",
+   "zoom billing",
+   "downgrade zoom"
+  ],
+  "broad": [
+   "zoom user",
+   "zoom admin"
+  ]
+ },
+ "gathered": 376,
+ "distinct": 172,
+ "clusters": {
+  "reclaim-licenses": [],
+  "inactive-users": [],
+  "offboarding": [],
+  "renewal": []
+ },
+ "unclustered": [],
+ "dropped_notes": {
+  "zoom licenses, zoom licensing, zoom meeting licenses, zoom business licenses, add user to zoom account, zoom us billing cancel subscription": "variants of topics already tracked (zoom license, zoom license types, how to add users to zoom account, how to cancel zoom subscription)",
+  "zoom basic plan (9900, kd 44), zoom workplace basic plan (1600), zoom basic account (210)": "same page as the tracked zoom basic license; not re-proposed, reported to the owner because the tracked line records vol 420",
+  "zoom pro license, zoom monthly/annual/yearly subscription, zoom plans, every price/cost/pricing row from ranked:zylo.com": "buying or price intent; zylo ranks for all of them with one page, /blog/zoom-license-cost; never-write: Zoom prices",
+  "zoom usage report (90, kd 14), zoom licensed user (20), zoom user management, zoom billing, zoom renewal, zoom admin *": "navigational per Labs",
+  "zoom renewal coupon code": "never-write: discounts",
+  "zoom phone/room/webinar licenses, large meeting add-on, zoom h1/h4n/r8 user manual": "other Zoom products or Zoom recorder hardware, off-subject",
+  "how to make someone an admin on zoom (topic 40, kd 12)": "fits no cluster and is not about licences; dropped last month for the same reason",
+  "non-zoom rows from ranked:zylo.com": "other vendors, off-subject"
+ },
+ "filtered_out": [
+  {
+   "keyword": "zoom admin",
+   "volume": 4400,
+   "kd": 27,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin login",
+   "volume": 1900,
+   "kd": 44,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin portal",
+   "volume": 1000,
+   "kd": 38,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin console",
+   "volume": 320,
+   "kd": 22,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "admin zoom",
+   "volume": 320,
+   "kd": 33,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin center",
+   "volume": 210,
+   "kd": 49,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin portal login",
+   "volume": 70,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin download",
+   "volume": 70,
+   "kd": 47,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "admin zoom login",
+   "volume": 70,
+   "kd": 33,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin dashboard",
+   "volume": 50,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin panel",
+   "volume": 50,
+   "kd": 24,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom login admin",
+   "volume": 50,
+   "kd": 47,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom it admin download",
+   "volume": 40,
+   "kd": 0,
+   "intent": "transactional",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom rooms admin",
+   "volume": 40,
+   "kd": 16,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom phone admin",
+   "volume": 40,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom room admin",
+   "volume": 40,
+   "kd": 10,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom for it admin",
+   "volume": 30,
+   "kd": 36,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin account",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin portal url",
+   "volume": 30,
+   "kd": 19,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin settings",
+   "volume": 30,
+   "kd": 22,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin roles",
+   "volume": 20,
+   "kd": 31,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom portal admin",
+   "volume": 20,
+   "kd": 32,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin role",
+   "volume": 20,
+   "kd": 25,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin console login",
+   "volume": 20,
+   "kd": 39,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "how to make someone an admin on zoom",
+   "volume": 20,
+   "kd": 12,
+   "intent": "informational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "how-to make someone an admin on zoom",
+   "volume": 20,
+   "kd": 12,
+   "intent": "informational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin training",
+   "volume": 20,
+   "kd": 40,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom admin page",
+   "volume": 20,
+   "kd": 17,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom phone admin login",
+   "volume": 20,
+   "kd": 31,
+   "intent": "navigational",
+   "source": "suggestions:zoom admin"
+  },
+  {
+   "keyword": "zoom billing",
+   "volume": 320,
+   "kd": 44,
+   "intent": "commercial",
+   "source": "suggestions:zoom billing"
+  },
+  {
+   "keyword": "zoom us billing",
+   "volume": 260,
+   "kd": 38,
+   "intent": "navigational",
+   "source": "suggestions:zoom billing"
+  },
+  {
+   "keyword": "zoom us billing cancel subscription",
+   "volume": 90,
+   "kd": 22,
+   "intent": "transactional",
+   "source": "suggestions:zoom billing"
+  },
+  {
+   "keyword": "zoom billing login",
+   "volume": 70,
+   "kd": 48,
+   "intent": "navigational",
+   "source": "suggestions:zoom billing"
+  },
+  {
+   "keyword": "zoom care billing",
+   "volume": 40,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom billing"
+  },
+  {
+   "keyword": "zoom billing phone number",
+   "volume": 30,
+   "kd": 38,
+   "intent": "navigational",
+   "source": "suggestions:zoom billing"
+  },
+  {
+   "keyword": "zoom billing portal",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom billing"
+  },
+  {
+   "keyword": "billing zoom",
+   "volume": 20,
+   "kd": 44,
+   "intent": "navigational",
+   "source": "suggestions:zoom billing"
+  },
+  {
+   "keyword": "zoom us billing payment",
+   "volume": 20,
+   "kd": 30,
+   "intent": "navigational",
+   "source": "suggestions:zoom billing"
+  },
+  {
+   "keyword": "zoom licensed user",
+   "volume": 20,
+   "kd": 17,
+   "intent": "navigational",
+   "source": "suggestions:zoom licensed user"
+  },
+  {
+   "keyword": "zoom licenses",
+   "volume": 590,
+   "kd": 32,
+   "intent": "commercial",
+   "source": "suggestions:zoom licenses"
+  },
+  {
+   "keyword": "zoom licenses cost",
+   "volume": 260,
+   "kd": 32,
+   "intent": "commercial",
+   "source": "suggestions:zoom licenses"
+  },
+  {
+   "keyword": "zoom phone licenses",
+   "volume": 260,
+   "kd": 46,
+   "intent": "informational",
+   "source": "suggestions:zoom licenses"
+  },
+  {
+   "keyword": "zoom meeting licenses",
+   "volume": 70,
+   "kd": 49,
+   "intent": "informational",
+   "source": "suggestions:zoom licenses"
+  },
+  {
+   "keyword": "zoom business licenses",
+   "volume": 70,
+   "kd": 22,
+   "intent": "commercial",
+   "source": "suggestions:zoom licenses"
+  },
+  {
+   "keyword": "zoom renewal coupon code",
+   "volume": 20,
+   "kd": 0,
+   "intent": "transactional",
+   "source": "suggestions:zoom renewal"
+  },
+  {
+   "keyword": "zoom coupon code renewal",
+   "volume": 20,
+   "kd": 0,
+   "intent": "commercial",
+   "source": "suggestions:zoom renewal"
+  },
+  {
+   "keyword": "zoom renewal",
+   "volume": 20,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom renewal"
+  },
+  {
+   "keyword": "zoom usage report",
+   "volume": 90,
+   "kd": 14,
+   "intent": "navigational",
+   "source": "suggestions:zoom usage report"
+  },
+  {
+   "keyword": "zoom meeting user guide",
+   "volume": 140,
+   "kd": 11,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom h1 user manual",
+   "volume": 140,
+   "kd": 1,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom meetings user guide",
+   "volume": 140,
+   "kd": 31,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom h4n user manual",
+   "volume": 110,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom h6 user manual",
+   "volume": 110,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom user management",
+   "volume": 90,
+   "kd": 48,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom h5 user manual",
+   "volume": 90,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom h2n user manual",
+   "volume": 90,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom user interface",
+   "volume": 70,
+   "kd": 49,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom user guide pdf",
+   "volume": 70,
+   "kd": 11,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom r8 user manual",
+   "volume": 70,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom h4 user manual",
+   "volume": 50,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom r16 user manual",
+   "volume": 50,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "add user to zoom account",
+   "volume": 50,
+   "kd": 27,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom r24 user manual",
+   "volume": 40,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "where is user management in zoom",
+   "volume": 40,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom user guide",
+   "volume": 40,
+   "kd": 29,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom q2n user manual",
+   "volume": 40,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom 505 user manual",
+   "volume": 30,
+   "kd": 0,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom room user guide",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "user management zoom",
+   "volume": 30,
+   "kd": 48,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom rooms user guide",
+   "volume": 30,
+   "kd": 0,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom licensed user",
+   "volume": 20,
+   "kd": 17,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom license user",
+   "volume": 20,
+   "kd": 38,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom add user",
+   "volume": 20,
+   "kd": 42,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom user api",
+   "volume": 20,
+   "kd": 33,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom phone user guide",
+   "volume": 20,
+   "kd": 18,
+   "intent": "navigational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom h1 user manual pdf",
+   "volume": 20,
+   "kd": 5,
+   "intent": "informational",
+   "source": "suggestions:zoom user"
+  },
+  {
+   "keyword": "zoom basic plan",
+   "volume": 9900,
+   "kd": 44,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 9,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "costs of zoom",
+   "volume": 6600,
+   "kd": 21,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 6,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "price for zoom",
+   "volume": 6600,
+   "kd": 14,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 6,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom pricing",
+   "volume": 6600,
+   "kd": 42,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 8,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom pro cost",
+   "volume": 2400,
+   "kd": 29,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 11,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom pro pricing",
+   "volume": 2400,
+   "kd": 24,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 15,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom workplace pro plan",
+   "volume": 2400,
+   "kd": 27,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 10,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom professional account",
+   "volume": 1900,
+   "kd": 60,
+   "intent": "navigational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 16,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom plans",
+   "volume": 1600,
+   "kd": 24,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 10,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom pro subscription",
+   "volume": 1600,
+   "kd": 31,
+   "intent": "transactional",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 16,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom workplace basic plan",
+   "volume": 1600,
+   "kd": 27,
+   "intent": "navigational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 12,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom workplace pricing",
+   "volume": 1600,
+   "kd": 19,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 17,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom workplace pro pricing",
+   "volume": 1300,
+   "kd": 30,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 13,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "how much does zoom cost",
+   "volume": 1000,
+   "kd": 39,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 8,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "how much does zoom costs",
+   "volume": 1000,
+   "kd": 39,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 7,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "how much is zoom",
+   "volume": 1000,
+   "kd": 33,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 14,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom online meeting pricing",
+   "volume": 1000,
+   "kd": 52,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 13,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom webinar price",
+   "volume": 1000,
+   "kd": 63,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 19,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom price plans",
+   "volume": 880,
+   "kd": 16,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 8,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom pricing plan",
+   "volume": 880,
+   "kd": 30,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 11,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom pricing plans",
+   "volume": 880,
+   "kd": 38,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 12,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "how much is zoom professional",
+   "volume": 720,
+   "kd": 16,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 10,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom account cost",
+   "volume": 720,
+   "kd": 44,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 12,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom paid plan",
+   "volume": 720,
+   "kd": 23,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 11,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom paid plans",
+   "volume": 720,
+   "kd": 27,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 11,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom payment plan",
+   "volume": 720,
+   "kd": 25,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 19,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom pro license",
+   "volume": 720,
+   "kd": 40,
+   "intent": "transactional",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 9,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom room license",
+   "volume": 720,
+   "kd": 35,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 17,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom rooms license",
+   "volume": 720,
+   "kd": 19,
+   "intent": "navigational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 13,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom subscription costs",
+   "volume": 720,
+   "kd": 33,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 15,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom workplace basic",
+   "volume": 720,
+   "kd": 47,
+   "intent": "navigational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 17,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "how much is zoom per month",
+   "volume": 590,
+   "kd": 17,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 13,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom business plans",
+   "volume": 590,
+   "kd": 40,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 12,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom license",
+   "volume": 590,
+   "kd": 49,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 12,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom licenses",
+   "volume": 590,
+   "kd": 32,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 13,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom licensing",
+   "volume": 590,
+   "kd": 38,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 8,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom monthly subscription",
+   "volume": 590,
+   "kd": 48,
+   "intent": "transactional",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 9,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom plans and pricing",
+   "volume": 590,
+   "kd": 37,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 14,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "how much is a zoom account",
+   "volume": 480,
+   "kd": 37,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 9,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom large meeting add on",
+   "volume": 480,
+   "kd": 29,
+   "intent": "transactional",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 19,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom large meeting add-on",
+   "volume": 480,
+   "kd": 32,
+   "intent": "transactional",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 20,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom membership",
+   "volume": 480,
+   "kd": 100,
+   "intent": "navigational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 11,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom paid",
+   "volume": 480,
+   "kd": 48,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 13,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom webinar license",
+   "volume": 480,
+   "kd": 54,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 16,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "does zoom cost money",
+   "volume": 390,
+   "kd": 32,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 6,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "is zoom workplace free",
+   "volume": 390,
+   "kd": 100,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 13,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom rooms pricing",
+   "volume": 390,
+   "kd": 25,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 7,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "how much does a zoom account cost",
+   "volume": 320,
+   "kd": 23,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 7,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "how much is a zoom subscription",
+   "volume": 320,
+   "kd": 28,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 11,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom account pricing",
+   "volume": 320,
+   "kd": 13,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 9,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "cost of zoom account",
+   "volume": 260,
+   "kd": 30,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 7,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom business pricing",
+   "volume": 260,
+   "kd": 20,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 11,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom meeting costs",
+   "volume": 260,
+   "kd": 29,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 6,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom meeting pricing",
+   "volume": 260,
+   "kd": 23,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 8,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom membership cost",
+   "volume": 260,
+   "kd": 21,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 9,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom phone license",
+   "volume": 260,
+   "kd": 26,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 15,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "how much is zoom subscription",
+   "volume": 210,
+   "kd": 28,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 11,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom basic account",
+   "volume": 210,
+   "kd": 50,
+   "intent": "navigational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 18,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom package",
+   "volume": 210,
+   "kd": 36,
+   "intent": "transactional",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 13,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom packages",
+   "volume": 210,
+   "kd": 27,
+   "intent": "transactional",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 11,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom professional membership",
+   "volume": 210,
+   "kd": 51,
+   "intent": "navigational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 11,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom subscription plans",
+   "volume": 210,
+   "kd": 16,
+   "intent": "transactional",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 9,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom workplace business plan",
+   "volume": 210,
+   "kd": 24,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 12,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom annual subscription",
+   "volume": 170,
+   "kd": 18,
+   "intent": "transactional",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 9,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom enterprise pricing",
+   "volume": 170,
+   "kd": 13,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 9,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom levels",
+   "volume": 170,
+   "kd": 33,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 14,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom options",
+   "volume": 170,
+   "kd": 44,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 18,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom subscriptions",
+   "volume": 170,
+   "kd": 44,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 10,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom webinar cost",
+   "volume": 170,
+   "kd": 33,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 11,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom workplace pro cost",
+   "volume": 170,
+   "kd": 16,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 7,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom workplace pro license",
+   "volume": 170,
+   "kd": 21,
+   "intent": "transactional",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 4,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "how much is zoom premium",
+   "volume": 140,
+   "kd": 15,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 8,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom basic license",
+   "volume": 140,
+   "kd": 27,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 9,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom cost per year",
+   "volume": 140,
+   "kd": 19,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 9,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom costs per year",
+   "volume": 140,
+   "kd": 13,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 7,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom events price",
+   "volume": 140,
+   "kd": 31,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 11,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom fees",
+   "volume": 140,
+   "kd": 14,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 7,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom monthly costs",
+   "volume": 140,
+   "kd": 10,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 5,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom paid account",
+   "volume": 140,
+   "kd": 69,
+   "intent": "navigational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 19,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom pro monthly subscription",
+   "volume": 140,
+   "kd": 19,
+   "intent": "transactional",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 10,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom subscription price",
+   "volume": 140,
+   "kd": 19,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 8,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom subscription prices",
+   "volume": 140,
+   "kd": 19,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 8,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom webinar plans",
+   "volume": 140,
+   "kd": 53,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 11,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom workplace business plus",
+   "volume": 140,
+   "kd": 32,
+   "intent": "transactional",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 12,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom yearly subscription",
+   "volume": 140,
+   "kd": 27,
+   "intent": "transactional",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 10,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "paid zoom account",
+   "volume": 110,
+   "kd": 45,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 19,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "paid zoom accounts",
+   "volume": 110,
+   "kd": 48,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 19,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom meeting basic",
+   "volume": 110,
+   "kd": 35,
+   "intent": "navigational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 11,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom meeting plan",
+   "volume": 110,
+   "kd": 44,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 11,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom meeting plans",
+   "volume": 110,
+   "kd": 37,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 10,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom meetings basic",
+   "volume": 110,
+   "kd": 41,
+   "intent": "navigational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 8,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom rate",
+   "volume": 110,
+   "kd": 21,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 5,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom rates",
+   "volume": 110,
+   "kd": 29,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 8,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom room cost",
+   "volume": 110,
+   "kd": 23,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 6,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom room subscription",
+   "volume": 110,
+   "kd": 28,
+   "intent": "transactional",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 7,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "zoom rooms subscription",
+   "volume": 110,
+   "kd": 32,
+   "intent": "transactional",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 8,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "cost of zoom subscription",
+   "volume": 90,
+   "kd": 31,
+   "intent": "commercial",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 12,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  },
+  {
+   "keyword": "do i have to pay for zoom",
+   "volume": 90,
+   "kd": 65,
+   "intent": "informational",
+   "source": "ranked:zylo.com",
+   "rank_competitor": 13,
+   "url": "https://zylo.com/blog/zoom-license-cost"
+  }
+ ]
+}
