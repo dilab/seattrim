@@ -40,6 +40,12 @@ Paths are short for `resources/views/public/blog/posts/<name>.blade.php`: **hub*
    > Someone leaves, you deactivate their Zoom account, and a month later the invoice hasn't changed. It's a common frustration for Zoom admins. It feels like the deactivated user is still holding the license. Usually they aren't. The seat is still on your plan, and that's a different problem with a different fix.
 3. report — a procedure the reader can follow from the paragraph alone, with the reason for each step:
    > To check a 90-day threshold, run three reports (this month, last month, the month before) and keep only the users who appear as inactive in *all three*. Anyone who hosted even once in any of them drops out. Export each to CSV and match on email address in a spreadsheet.
+4. report (refresh, PR #4 after review) — says only what Zoom's help page says about a control, and says where the documentation stops:
+   > For more detail on one host, click their email to see their meetings in the range. From there, **Export as CSV File** downloads them, and **Generate details report** queues a report instead: Zoom sends you to the **Report Queue** tab, where you can **Download** the CSV or **Delete** it. Zoom doesn't say how long a queued report is kept, so download it when it's ready.
+   <!-- proposed by feedback 2026-12-07; the rule exists (review-rubric.md › Automatic fails: "A Zoom price, limit or behaviour with no entry in docs/zoom-api-notes.md") and drafts still broke it 3× in 3 PRs:
+        PR #2 round 1 #1: "Zoom Phone … has its own purchased and assigned counts" has no source
+        PR #2 round 1 #2: "Removing a Zoom Rooms license is a change to that plan's quantity, not something you do in the user list." neither half is sourced
+        PR #4 round 1 #1: "Generate details report prepares a fuller file" is a Zoom behaviour with no source -->
 
 ## Bad paragraphs
 Rewrites of the three paragraphs above, written for this file to show what to avoid. None of these appear on the site.
@@ -50,6 +56,8 @@ Rewrites of the three paragraphs above, written for this file to show what to av
    > Ever wondered why your Zoom bill never seems to go down? In today's fast-paced world of hybrid work, license management can be a real headache. The good news is that there's a seamless way to unlock hidden savings.
 3. Fault: vague where the original is exact (no window count, no matching rule) and pushes the product before the manual method.
    > Checking for inactivity over longer periods can be tricky, so it's important to note that you may need to look at more than one report. Rather than wrestling with spreadsheets, let SeatTrim's robust automation streamline the whole process for you.
+4. Fault: fills a gap in Zoom's documentation with a plausible guess. Zoom's page says the details report goes to the Report Queue; it never says the file is fuller or how long it is kept. If docs/zoom-api-notes.md §15 has no row for it, leave it out or say Zoom doesn't say.
+   > For more detail on one host, click their email to see their meetings in the range. From there, **Export as CSV File** downloads them, and **Generate details report** prepares a fuller file with every participant. Zoom keeps it in the **Report Queue** tab for a few days.
 
 ## Banned words and patterns
 <!-- Words never seen in the existing articles that AI drafts tend to add, plus anything the owner bans. Start from this list and remove any the articles actually use. -->
