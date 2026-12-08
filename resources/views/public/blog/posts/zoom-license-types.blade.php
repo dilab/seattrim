@@ -10,8 +10,8 @@
     </thead>
     <tbody>
         <tr><td>The plan</td><td>What the account bought, with a license quantity.</td><td>The billing page and your Account profile.</td></tr>
-        <tr><td>The user type</td><td>Whether one person is Basic or Licensed.</td><td>The user list in User Management → Users.</td></tr>
-        <tr><td>Add-on licenses</td><td>Extras assigned to one user on top.</td><td>Licenses and add-ons, when you edit a user.</td></tr>
+        <tr><td>The user type</td><td>Whether one person is Basic or Licensed.</td><td>The user list in <strong>User Management → Users</strong>.</td></tr>
+        <tr><td>Add-on licenses</td><td>Extras assigned to one user on top.</td><td><strong>Licenses and add-ons</strong>, when you edit a user.</td></tr>
     </tbody>
 </table>
 <p><img src="{{ asset('images/blog/zoom-license-types/layers.webp') }}" alt="Three layers of Zoom licensing: the plan is what the account bought, the user type is whether one person is Basic or Licensed, and add-on licenses are extras assigned to one user on top." width="1600" height="900" loading="lazy" decoding="async" class="w-full rounded-2xl"></p>
@@ -31,9 +31,9 @@
 <p>We don't cover ways around the limit. If someone keeps running into it, they need a license.</p>
 
 <h2>Licensed: what a paid seat adds</h2>
-<p>A Licensed user is one who has been assigned one of the licenses on your plan. In the portal that's the <strong>Zoom Workplace</strong> drop-down in the Edit User window, set to an available license. Zoom says that once you save, the license is applied and "they can use it immediately".</p>
+<p>A Licensed user is one who has been assigned one of the licenses on your plan. In the portal that's the <strong>Zoom Workplace</strong> drop-down in the <strong>Edit User</strong> window, set to an available license. Zoom says that once you save, the license is applied and "they can use it immediately".</p>
 <p>The headline difference is meeting length. Zoom's upgrade guide puts it in a few words: "licensed users are able to host meetings up to 30 hours in duration". The other features a license brings, and how many people can join a meeting, depend on the plan the license comes from.</p>
-<p>Notice that both numbers are about <em>hosting</em>. Everything a license adds is about hosting. It doesn't change what someone can join, and that decides most of the last part of this guide.</p>
+<p>Notice that both numbers are about <em>hosting</em>. A license doesn't change what someone can join, and that decides most of the last part of this guide.</p>
 
 <h2>Plans: Pro, Business, Business Plus and Enterprise</h2>
 <p>The plan is the account-level choice, and it sets what a Licensed user gets. Zoom's help center names the account types as Basic, Pro, Business, Education and Enterprise. The paid ones carry the Zoom Workplace name, so the billing page says "Zoom Workplace Pro" where you might expect "Pro".</p>
@@ -49,7 +49,7 @@
 <p>Add-ons are licenses for one product or one capacity, bought separately from the plan and assigned to individual users. Zoom's list includes Large Meeting, Zoom Webinars, Zoom Phone, Zoom Events, Zoom Sessions, Zoom Revenue Accelerator, Zoom Whiteboard Plus and Zoom Translated Captions, and it ends with "and more".</p>
 <p>Four rules explain most add-on surprises. The first three are Zoom's own.</p>
 <ul>
-    <li><strong>Most need a base license.</strong> "Before a user can have a Large Meeting, Webinar, and/or Zoom Events add-on license, they must have a Zoom Workplace license." Remove the Zoom Workplace license and the user can't hold those add-ons either.</li>
+    <li><strong>Many need a base license.</strong> "Before a user can have a Large Meeting, Webinar, and/or Zoom Events add-on license, they must have a Zoom Workplace license." Remove the Zoom Workplace license and the user can't hold those add-ons either.</li>
     <li><strong>They come in sizes.</strong> For Large Meeting, Webinar and Zoom Events licenses, you choose the size of the license when you assign it. An account can buy different sizes of the same add-on, such as Webinar 500 and Webinar 1000.</li>
     <li><strong>They don't stack.</strong> "Licenses of the same type, such as Webinar and Large Meeting, do not compound or stack when multiple of the same type are assigned to a user." Two Webinar licenses on one person don't add up to a bigger webinar.</li>
     <li><strong>Each has its own count.</strong> Webinar and Large Meeting plans have their own purchased and assigned numbers, separate from your meeting licenses. A spare Large Meeting license can't be handed to someone as a meeting license.</li>
@@ -72,17 +72,17 @@
 <h2>Seeing all three in the portal</h2>
 <p>You can read the plan, the user types and the add-ons for your own account in a few minutes.</p>
 <ol>
-    <li><strong>Check the account type.</strong> Click your profile picture, then <strong>Admin Center</strong>. The Account profile page opens, and the account type is under Basic Information.</li>
+    <li><strong>Check the account type.</strong> Click your profile picture, then <strong>Admin Center</strong>. The <strong>Account profile</strong> page opens, and the account type is under <strong>Basic Information</strong>.</li>
     <li><strong>Check the license quantities.</strong> They're on the billing page, under <strong>Plan Management</strong> or <strong>Account Management → Billing</strong> depending on your account, for the plan and for each add-on.</li>
-    <li><strong>Open the user list.</strong> <strong>User Management → Users</strong> shows each person's licenses. <strong>Edit</strong> on a user shows the Zoom Workplace drop-down and the Licenses and add-ons section.</li>
-    <li><strong>Open the Advanced tab.</strong> Its User Summary gives the total number of users and how many are assigned to each license and permission type.</li>
+    <li><strong>Open the user list.</strong> <strong>User Management → Users</strong> shows each person's licenses. <strong>Edit</strong> on a user shows the <strong>Zoom Workplace</strong> drop-down and the <strong>Licenses and add-ons</strong> section.</li>
+    <li><strong>Open the Advanced tab.</strong> Its <strong>User Summary</strong> gives the total number of users and how many are assigned to each license and permission type.</li>
 </ol>
 <p><img src="{{ asset('images/blog/zoom-license-types/steps.webp') }}" alt="Four checks in the Zoom web portal: check the account type, check the license quantities, open the user list, open the Advanced tab." width="1600" height="900" loading="lazy" decoding="async" class="w-full rounded-2xl"></p>
 <p>Put the User Summary next to the quantities from the second check. Where the purchased number is higher than the assigned one, you have licenses nobody holds. Where the two are equal, the next person you add as Licensed needs a license you don't have.</p>
 
 <h3>Why Zoom asks a user to pay</h3>
 <p>When someone in your account says Zoom is asking them to pay, start with their user type, not the account's plan. A paid account doesn't make every user in it Licensed. A Basic user who tries something that needs a license, such as hosting past 40 minutes, is on the wrong side of that line.</p>
-<p>Zoom's help center doesn't list every prompt a user can meet, so check the facts instead. Ask them to open their <strong>Profile</strong> page and read what's listed under Account, or look them up in the user list yourself. If they should be Licensed and you have a license free, assign it. If they were invited and never activated their account, they're on the <strong>Pending</strong> tab.</p>
+<p>Zoom's help center doesn't list every prompt a user can meet, so check the facts instead. Ask them to open their <strong>Profile</strong> page and read what's listed under <strong>Account</strong>, or look them up in the user list yourself. If they should be Licensed and you have a license free, assign it. If they were invited and never activated their account, they're on the <strong>Pending</strong> tab.</p>
 
 <h2>Who needs to be Licensed at all</h2>
 <p>A plan comparison tells you what a license includes. It doesn't tell you who should have one, and that's the question that sets your seat count. Sort people by what they host, not by seniority or by who asked first.</p>
@@ -92,7 +92,7 @@
     <li><strong>People who host a short meeting now and then.</strong> Basic with Zoom Meetings Basic covers them, up to 40 minutes a meeting.</li>
     <li><strong>People who hold a Large Meeting, Webinar or Zoom Events add-on.</strong> They need a Zoom Workplace license underneath, however rarely they host anything else.</li>
 </ul>
-<p><img src="{{ asset('images/blog/zoom-license-types/takeaway.webp') }}" alt="Everything a license adds is about hosting." width="1600" height="900" loading="lazy" decoding="async" class="w-full rounded-2xl"></p>
+<p><img src="{{ asset('images/blog/zoom-license-types/takeaway.webp') }}" alt="Joining doesn't take a license." width="1600" height="900" loading="lazy" decoding="async" class="w-full rounded-2xl"></p>
 <p>Don't guess who hosts. Zoom's <strong>Inactive Hosts</strong> report lists the users who didn't host a meeting or webinar in a period you choose. Before you move anyone from Licensed to Basic, go through the downgrade checklist in the guide linked at the top. It covers the cases this page skips, such as upcoming meetings and new starters.</p>
 <p>And keep the two numbers apart. <strong>Changing a user from Licensed to Basic frees a seat. It doesn't change the bill.</strong> The bill changes when you lower the license quantity on the plan, and that takes effect at the end of the billing cycle.</p>
 
