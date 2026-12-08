@@ -68,6 +68,23 @@ class Blog
                     'Making the renewal count a routine',
                 ],
             ],
+            'zoom-license-types' => [
+                'title' => 'Zoom license types: plans, user types and add-ons explained',
+                'description' => 'Zoom licenses the way an admin sees them: the account\'s plan, each user\'s type (Basic or Licensed), add-ons on top, and who needs Licensed at all.',
+                'type' => 'spoke',
+                'published_at' => '2026-12-08',
+                'outline' => [
+                    'Three layers: the plan, the user type and the add-ons',
+                    'Basic: the free user type',
+                    'Licensed: what a paid seat adds',
+                    'Plans: Pro, Business, Business Plus and Enterprise',
+                    'Add-on licenses: assigned per user, counted on their own',
+                    'Billing cycle: monthly or annual, and when a change lands',
+                    'Seeing all three in the portal',
+                    'Who needs to be Licensed at all',
+                    'Keeping license types matched to what people do',
+                ],
+            ],
         ];
     }
 
