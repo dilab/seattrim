@@ -96,7 +96,7 @@
 - status: in-review:#6
 - branch: seo/B-005-zoom-license-types
 - claimed: 2026-12-08
-- review: round 1 needs-work 2026-12-08
+- review: round 2 ready 2026-12-08
 - revised: round 1 2026-12-08 (3/3 applied)
 - brief:
   intent: informational → guide; a Zoom admin or the person who pays for the account, trying to work out which kinds of license exist and which one a given user needs, usually before buying seats or before deciding who can drop to Basic
