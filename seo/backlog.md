@@ -93,7 +93,9 @@
 - also_targets: zoom license (vol 590, kd 49)
 - score: 3.8 (potential 7 × ease 6 × fit 9)
 - evidence: vol 90/mo (topic 1110: kw + 1 PAA with data (10) + 8 variants (420) + folded "zoom license" (590)), KD 28, intent informational, top5 median 2056 words (3 pages), features: ai_overview, people_also_ask, big brands in top10: 3, ours: none, pages parsed 3/5 for this keyword plus 2 from the "zoom license" SERP (6 of the top 9 were unresolved Google redirects or forums). "zoom license" was folded in because one page with one h1 answers both; no second item
-- status: claimed:2026-12-08
+- status: in-review:#6
+- branch: seo/B-005-zoom-license-types
+- claimed: 2026-12-08
 - brief:
   intent: informational → guide; a Zoom admin or the person who pays for the account, trying to work out which kinds of license exist and which one a given user needs, usually before buying seats or before deciding who can drop to Basic
   must cover: Basic (free) and what it includes; Pro; Business and Business Plus; Enterprise; add-on licenses (Large Meeting, Webinar, Zoom Rooms, Zoom Phone); monthly versus annual billing
