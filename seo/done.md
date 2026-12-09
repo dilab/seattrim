@@ -2,3 +2,4 @@
 - 2026-12-01 B-004 write resources/views/public/blog/posts/reduce-zoom-license-quantity.blade.php pr#2
 - 2026-12-03 B-001 refresh resources/views/public/blog/posts/how-to-free-up-zoom-licenses.blade.php pr#3
 - 2026-12-04 B-002 refresh resources/views/public/blog/posts/zoom-inactive-users-report-explained.blade.php pr#4
+- 2026-12-09 B-005 write resources/views/public/blog/posts/zoom-license-types.blade.php pr#6
