@@ -52,7 +52,11 @@
 - target: /blog/zoom-deactivated-user-still-using-a-license
 - score: 0.4 (potential 1 × ease 6 × fit 7)
 - evidence: vol none (topic <20: no Labs or Ads data; SERP has no PAA), KD treated as 50, intent informational (from SERP; no Labs row), top5 median n/a, features: ai_overview, big brands in top10: 9, ours: none in the top 10 (Search Console 2026-11-27: 11 impressions at position 6.2), pages parsed 0/5 (the whole top 10 is Zoom's community forum, so must cover comes from the thread titles, not parsed pages); page is 750 words, under the 1200 floor; sitecheck 2026-11-30: description is 207 chars (max 165), to be fixed in this refresh
-- status: claimed:2026-12-09
+- status: in-review:#7
+- branch: seo/B-003-blog/zoom-deactivated-user-still-using-a-license
+- claimed: 2026-12-09
+- review: round 2 ready 2026-12-09
+- revised: round 1 2026-12-09 (2/2 applied)
 - brief:
   intent: informational → how-to; a Zoom admin who deactivated a leaver and still sees the seat counted, or cannot remove the user, and went to the community forum first
   must cover: what deactivation does to the license and the seat; a deactivated user who still shows as Licensed; a user who cannot be deleted from User Management; what the user sees ("your account has been disabled by your admin"); what happens to access when a license is removed or expires
@@ -93,7 +97,7 @@
 - also_targets: zoom license (vol 590, kd 49)
 - score: 3.8 (potential 7 × ease 6 × fit 9)
 - evidence: vol 90/mo (topic 1110: kw + 1 PAA with data (10) + 8 variants (420) + folded "zoom license" (590)), KD 28, intent informational, top5 median 2056 words (3 pages), features: ai_overview, people_also_ask, big brands in top10: 3, ours: none, pages parsed 3/5 for this keyword plus 2 from the "zoom license" SERP (6 of the top 9 were unresolved Google redirects or forums). "zoom license" was folded in because one page with one h1 answers both; no second item
-- status: in-review:#6
+- status: done:2026-12-09
 - branch: seo/B-005-zoom-license-types
 - claimed: 2026-12-08
 - review: round 2 ready 2026-12-08
