@@ -55,7 +55,7 @@
 - status: in-review:#7
 - branch: seo/B-003-blog/zoom-deactivated-user-still-using-a-license
 - claimed: 2026-12-09
-- review: round 1 needs-work 2026-12-09
+- review: round 2 ready 2026-12-09
 - revised: round 1 2026-12-09 (2/2 applied)
 - brief:
   intent: informational → how-to; a Zoom admin who deactivated a leaver and still sees the seat counted, or cannot remove the user, and went to the community forum first
