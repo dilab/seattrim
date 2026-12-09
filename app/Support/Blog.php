@@ -42,7 +42,7 @@ class Blog
             ],
             'zoom-deactivated-user-still-using-a-license' => [
                 'title' => 'Zoom deactivated user still using a license? Here is why, and the fix',
-                'description' => 'Deactivating a Zoom user removes their license, but the seat stays on your bill until renewal. Where the seat goes, how to check for leftovers, and what to do: reassign, reduce, or delete with data transfer.',
+                'description' => 'Deactivating a Zoom user removes their license, but the seat stays on your bill until renewal. Check for leftovers, remove stuck users and reduce the count.',
                 'type' => 'spoke',
                 'published_at' => '2026-10-15',
                 'outline' => [
