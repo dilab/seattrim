@@ -55,6 +55,7 @@
 - status: in-review:#7
 - branch: seo/B-003-blog/zoom-deactivated-user-still-using-a-license
 - claimed: 2026-12-09
+- review: round 1 needs-work 2026-12-09
 - brief:
   intent: informational → how-to; a Zoom admin who deactivated a leaver and still sees the seat counted, or cannot remove the user, and went to the community forum first
   must cover: what deactivation does to the license and the seat; a deactivated user who still shows as Licensed; a user who cannot be deleted from User Management; what the user sees ("your account has been disabled by your admin"); what happens to access when a license is removed or expires
