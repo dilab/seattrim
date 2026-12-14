@@ -167,3 +167,60 @@
   avoid: definition intro; the PAA "Can two people join a Zoom from the same account?" (sharing one Licensed account is never-write) and "How do I join someone else's Zoom meeting?" (off-subject); sub-account or master-account behaviour with no row in docs/zoom-api-notes.md §15 (answer that question only as far as Zoom's help center goes); seat prices; the pending-invite clean-up the hub owns (link to it)
   sources: https://www.mitel.com/sites/default/files/s3_imports/Business%20Phone%20Systems/MiVoice%20MX-ONE/8.1/en/online-cpi-html/CPI_DITA/4_GS/57_1531-ANF90143/Topics/Adding_a_new_Zoom_user.html, https://community.zoom.com/meetings-2/how-do-i-give-my-employee-access-to-the-zoom-account-i-have-set-up-for-her-12737 (forum thread, for the questions only; facts come from Zoom's help center)
   serp_context: seo/data/serp/2026-12-07/how-to-add-users-to-zoom-account.json
+
+### [B-009] write: how to cancel zoom subscription
+- type: write
+- cluster: renewal
+- score: 5.6 (potential 8 × ease 10 × fit 7)
+- evidence: vol 1600/mo (topic 5760: kw + 2 PAA with data (20) + 23 variants (4140)), KD 7, intent informational, top5 median 850 words (3 pages), features: ai_overview, people_also_ask, video, big brands in top10: 6, ours: none, pages parsed 3/5 (3 fetched, all Zoom's help center, which holds ranks 1–3; the rest is Zoom's forums and unresolved redirects). The searcher is mostly an individual or small-team owner cancelling outright, wider than the ICP; the brief keeps the admin case (reduce instead of cancel) as the part only this site covers. The renewal cluster still has no hub
+- status: open
+- brief:
+  intent: informational → how-to; an account owner or billing admin who wants the charges to stop, often days before a renewal, who may have looked for a Cancel button and not found it, or who only needs fewer seats and thinks cancelling is the only way
+  must cover: who is allowed to cancel (owner, admin, or a role with billing privileges) and the web-portal steps in Plans and billing; add-ons are cancelled before the base plan; what happens afterwards (the plan runs to the end of the paid term, then the account becomes Basic); a subscription bought through Google Play, the Apple App Store or a reseller is cancelled there, not in the portal; when cancelling is blocked (unpaid balance, no self-service option, no access to the owner's email)
+  must answer: Can I cancel my Zoom subscription after one month? | How do I completely cancel my subscription? | Why can't I delete my Zoom account? | How do I remove the payment method in Zoom?
+  angle: Zoom's help center answers this across three separate articles (direct, Google Play, troubleshooting charges) and nothing else in the top 10 is an article. Put the whole decision on one page: first work out where the subscription is billed, then the steps for that route, then what the account looks like the day after the term ends. Add the fork nobody on the SERP offers: if the account is staying and only has too many seats, reduce the license quantity instead of cancelling, with a link to that guide. Every statement about timing and refunds is quoted from the Zoom page it comes from and linked.
+  format: how-to, 1200–1500 words
+  images: hero, steps, compare, quote
+  internal links: /blog/reduce-zoom-license-quantity, /blog/how-to-free-up-zoom-licenses, /zoom-license-audit
+  avoid: definition intro; Zoom prices or what a refund would be worth (never-write: prices); refund or chargeback advice beyond what Zoom's page states (no legal advice); the reduce-quantity procedure the sibling page owns (link to it); any claim that a downgrade or a cancellation saves money today; phone-app walkthroughs not in Zoom's help center; deleting the account as a way to cancel unless Zoom's help center documents it
+  sources: https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066687, https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083524, https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066821
+  serp_context: seo/data/serp/2026-12-14/how-to-cancel-zoom-subscription.json
+
+### [B-010] write: transfer zoom account ownership
+- type: write
+- cluster: offboarding
+- score: 0.7 (potential 1 × ease 10 × fit 7)
+- evidence: vol 20/mo (topic 80: kw + 3 variants (60); no PAA has data), KD 0, intent transactional, top5 median n/a, features: ai_overview, people_also_ask, big brands in top10: 8, ours: none, pages parsed 0/5 (the whole top 9 is Zoom's community and developer forums plus one unresolved redirect, so must cover comes from the thread titles and PAA, not parsed pages)
+- status: open
+- brief:
+  intent: transactional → how-to; an admin or successor at an organization whose Zoom account owner is leaving or has already left, who has found that only the owner can hand the account over
+  must cover: what the owner role is and how it differs from admin; changing the account owner step by step, and that the current owner has to do it; what to do when the previous owner has already left or their sign-in is gone; what happens to the former owner's role and license afterwards; ownership of the account versus ownership of a Marketplace app or of one user's meetings
+  must answer: Can you transfer Zoom meeting ownership? | How do I change my email on Zoom? | What is the best way to transfer ownership?
+  angle: Every result is a forum thread from someone locked out after the owner left, and two of the top four are about transferring a Marketplace app, a different thing. Write the one page that separates the three "ownerships" (account, a user's meetings and recordings, an app), gives the documented steps for the first, and puts the owner hand-over into the leaver checklist before the account is deactivated, which is where it goes wrong.
+  format: how-to, 1200–1500 words
+  images: hero, steps, compare
+  internal links: /blog/zoom-deactivated-user-still-using-a-license, /blog/how-to-free-up-zoom-licenses, /zoom-license-audit
+  avoid: definition intro; the PAA "What happens if two people log into the same Zoom account?" (never-write: sharing one account); recovery routes through Zoom Support that are not in Zoom's help center; Marketplace app transfer steps beyond naming that it is separate; data-retention or legal advice; the deactivated-user license case the hub owns (link to it)
+  sources: none parsed; https://community.zoom.com/t5/Billing-Account-Management/Transferring-Ownership/m-p/205577, https://community.zoom.com/meetings-2/transferring-account-ownership-after-previous-owner-account-has-been-closed-30133 (forum threads, for the questions only; facts come from Zoom's help center)
+  serp_context: seo/data/serp/2026-12-14/transfer-zoom-account-ownership.json
+
+### [B-011] refresh: reduce zoom license quantity
+- type: refresh
+- cluster: renewal
+- target: /blog/reduce-zoom-license-quantity
+- also_targets: zoom license management (GSC top query; no volume data)
+- score: 0.5 (potential 1 × ease 7 × fit 7)
+- evidence: vol none (topic <20: no Labs or Ads data for the keyword or its PAA), KD treated as 50, intent informational (from SERP; no Labs row), top5 median 1981 words (1 page, a pricing piece), features: ai_overview, people_also_ask, big brands in top10: 4, ours: none in the top 10, pages parsed 1/5 (1 unparsed, HTTP 403; 7 of 9 results were unresolved redirects or forums). The page was published 2026-12-01 and is 1627 words; this is an early signal on a 13-day-old page, and the owner may prefer to let it sit
+- gsc: 2026-12-11: striking — imps 0→28 (n/a%), pos n/a→8.6, ctr 0%, top query "zoom license management" (1 imps)
+- status: open
+- brief:
+  intent: informational → how-to; the account owner or billing admin a few weeks before renewal who wants the seat count on the bill to come down
+  must cover: (1 page parsed, so this comes from the SERP titles and PAA) the direct answer to "how to reduce license in Zoom" in the first screen; reducing the quantity versus cancelling the subscription, since the top result and two others answer "cancel" for this query; the plan's seat limits that stop a reduction (only as Zoom's help center states them)
+  must answer: How to reduce license in Zoom?
+  angle: The page sits at 8.6 with no clicks, and Google fills the rest of the SERP with cancel-subscription and pricing pages because nothing else answers the question. Keep every section; add a short answer block under the intro that states the route in three lines, and one section on "reduce or cancel?" that sends the cancel case to its own page once B-009 is published.
+  format: how-to, 1600–1900 words
+  images: hero, compare
+  internal links: /blog/how-to-free-up-zoom-licenses, /blog/zoom-license-types, /zoom-license-audit
+  avoid: definition intro; Zoom prices or discounts; "How do I get around the 40-minute limit on Zoom?" and "Is Zoom free still only 40 minutes?" (never-write: ways around licensing; off-subject); "How do I decrease the Zoom size?" (off-subject); a "license management tools" section (never-write: roundups); the cancel procedure B-009 owns
+  sources: https://techpresso.co/blog/zoom-pricing (structure only; no prices)
+  serp_context: seo/data/serp/2026-12-14/reduce-zoom-license-quantity.json

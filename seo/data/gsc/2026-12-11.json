@@ -1,0 +1,426 @@
+{
+ "site": "sc-domain:seattrim.com",
+ "origin": "https://seattrim.com",
+ "window": {
+  "from": "2026-11-14",
+  "to": "2026-12-11",
+  "days": 28
+ },
+ "baseline": {
+  "from": "2026-10-17",
+  "to": "2026-11-13",
+  "days": 28
+ },
+ "min_impressions": 10,
+ "totals": {
+  "current": {
+   "clicks": 2,
+   "impressions": 152,
+   "ctr": 0.0132,
+   "position": 8.4
+  },
+  "prior": {
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": null
+  },
+  "delta": {
+   "clicks": 2,
+   "clicks_pct": null,
+   "impressions": 152,
+   "impressions_pct": null,
+   "position": null
+  }
+ },
+ "pages": [
+  {
+   "path": "/blog/zoom-deactivated-user-still-using-a-license",
+   "url": "https://seattrim.com/blog/zoom-deactivated-user-still-using-a-license",
+   "clicks": 1,
+   "impressions": 55,
+   "ctr": 0.0182,
+   "position": 5.9,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 1,
+    "clicks_pct": null,
+    "impressions": 55,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/blog/reduce-zoom-license-quantity",
+   "url": "https://seattrim.com/blog/reduce-zoom-license-quantity",
+   "clicks": 0,
+   "impressions": 28,
+   "ctr": 0,
+   "position": 8.6,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 28,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/blog/zoom-inactive-users-report-explained",
+   "url": "https://seattrim.com/blog/zoom-inactive-users-report-explained",
+   "clicks": 1,
+   "impressions": 26,
+   "ctr": 0.0385,
+   "position": 4.6,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 1,
+    "clicks_pct": null,
+    "impressions": 26,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/",
+   "url": "https://seattrim.com/",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 3.3,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 9,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/blog/how-to-free-up-zoom-licenses",
+   "url": "https://seattrim.com/blog/how-to-free-up-zoom-licenses",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 23.6,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 9,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/zoom-license-audit",
+   "url": "https://seattrim.com/zoom-license-audit",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 16.3,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 7,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/blog/zoom-license-types",
+   "url": "https://seattrim.com/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 18.3,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 3,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/support",
+   "url": "https://seattrim.com/support",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 2.7,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 3,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/docs",
+   "url": "https://seattrim.com/docs",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 3,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 2,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/forgot-password",
+   "url": "https://seattrim.com/forgot-password",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 57.5,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 2,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/pricing",
+   "url": "https://seattrim.com/pricing",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 3.5,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 2,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/register",
+   "url": "https://seattrim.com/register",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7.5,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 2,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/blog",
+   "url": "https://seattrim.com/blog",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 1,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/docs/faq",
+   "url": "https://seattrim.com/docs/faq",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 1,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/docs/remove-the-app",
+   "url": "https://seattrim.com/docs/remove-the-app",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 1,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/terms",
+   "url": "https://seattrim.com/terms",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 1,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  }
+ ],
+ "striking": [],
+ "top_queries": [
+  {
+   "query": "trim forgot password",
+   "page": "/forgot-password",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 57.5
+  },
+  {
+   "query": "settrim",
+   "page": "/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "query": "zoom license management",
+   "page": "/blog/reduce-zoom-license-quantity",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 30
+  },
+  {
+   "query": "zoom licenses",
+   "page": "/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 38
+  }
+ ],
+ "decaying_count": 0
+}

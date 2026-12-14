@@ -72,3 +72,17 @@
 {"ts":"2026-12-07T00:03:39.300Z","cmd":"parse","endpoint":"/on_page/content_parsing/live","cost":0.00015}
 {"ts":"2026-12-07T00:04:22.735Z","cmd":"serp","endpoint":"/serp/google/organic/live/advanced","cost":0.002}
 {"ts":"2026-12-07T00:04:27.326Z","cmd":"parse","endpoint":"/on_page/content_parsing/live","cost":0.0015}
+{"ts":"2026-12-14T00:11:26.764Z","cmd":"serp","endpoint":"/serp/google/organic/live/advanced","cost":0.002}
+{"ts":"2026-12-14T00:11:49.416Z","cmd":"serp","endpoint":"/serp/google/organic/live/advanced","cost":0.002}
+{"ts":"2026-12-14T00:12:14.649Z","cmd":"serp","endpoint":"/serp/google/organic/live/advanced","cost":0.002}
+{"ts":"2026-12-14T00:12:29.785Z","cmd":"overview","endpoint":"/dataforseo_labs/google/keyword_overview/live","cost":0.01248}
+{"ts":"2026-12-14T00:12:42.243Z","cmd":"volume","endpoint":"/keywords_data/google_ads/search_volume/live","cost":0.09}
+{"ts":"2026-12-14T00:12:44.303Z","cmd":"parse","endpoint":"/on_page/content_parsing/live","cost":0.00015}
+{"ts":"2026-12-14T00:12:46.363Z","cmd":"parse","endpoint":"/on_page/content_parsing/live","cost":0.00015}
+{"ts":"2026-12-14T00:12:48.269Z","cmd":"parse","endpoint":"/on_page/content_parsing/live","cost":0.00015}
+{"ts":"2026-12-14T00:12:50.489Z","cmd":"parse","endpoint":"/on_page/content_parsing/live","cost":0.00015}
+{"ts":"2026-12-14T00:12:51.802Z","cmd":"parse","endpoint":"/on_page/content_parsing/live","cost":0.00015}
+{"ts":"2026-12-14T00:13:05.611Z","cmd":"parse","endpoint":"/on_page/content_parsing/live","cost":0.0015}
+{"ts":"2026-12-14T00:13:14.359Z","cmd":"parse","endpoint":"/on_page/content_parsing/live","cost":0.0015}
+{"ts":"2026-12-14T00:13:25.592Z","cmd":"parse","endpoint":"/on_page/content_parsing/live","cost":0.0015}
+{"ts":"2026-12-14T00:13:29.778Z","cmd":"parse","endpoint":"/on_page/content_parsing/live","cost":0.0015}

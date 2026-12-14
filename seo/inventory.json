@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-14",
   "root": "seattrim",
   "articles_glob": "resources/views/public/blog/posts/*.blade.php",
   "sitemap": null,
@@ -106,22 +106,25 @@
       },
       "in_sitemap": false,
       "title": "Zoom deactivated user still using a license? Here is why, and the fix",
-      "description": "Deactivating a Zoom user removes their license, but the seat stays on your bill until renewal. Where the seat goes, how to check for leftovers, and what to do: reassign, reduce, or delete with data transfer.",
+      "description": "Deactivating a Zoom user removes their license, but the seat stays on your bill until renewal. Check for leftovers, remove stuck users and reduce the count.",
       "h1": "Zoom deactivated user still using a license? Here is why, and the fix",
       "h2s": [
         "Deactivating removes the license, not the seat",
+        "What the deactivated user sees, and how to undo it",
+        "Removing the license without deactivating: what the user keeps",
         "Check: are any deactivated users still Licensed?",
         "Your options",
+        "When Zoom won't let you remove a user",
         "Automating the clean-up"
       ],
-      "word_count": 750,
+      "word_count": 1671,
       "kind": "article",
       "images_dir": "public/images/blog/zoom-deactivated-user-still-using-a-license/",
       "last_commit": {
-        "date": "2026-09-28",
-        "author": "xuding",
-        "subject": "Blog: write the three Zoom license posts from verified Zoom sources",
-        "by_agent": false
+        "date": "2026-12-09",
+        "author": "Ding",
+        "subject": "seo: refresh /blog/zoom-deactivated-user-still-using-a-license (#7)",
+        "by_agent": true
       }
     },
     {
@@ -156,6 +159,40 @@
         "date": "2026-12-04",
         "author": "Ding",
         "subject": "seo: refresh /blog/zoom-inactive-users-report-explained (#4)",
+        "by_agent": true
+      }
+    },
+    {
+      "path": "/blog/zoom-license-types",
+      "file": "resources/views/public/blog/posts/zoom-license-types.blade.php",
+      "source": "articles",
+      "partial": {
+        "route": "blog.show",
+        "wrapper": "resources/views/public/blog/show.blade.php",
+        "registry": "app/Support/Blog.php"
+      },
+      "in_sitemap": false,
+      "title": "Zoom license types: plans, user types and add-ons explained",
+      "description": "Zoom licenses the way an admin sees them: the account's plan, each user's type (Basic or Licensed), add-ons on top, and who needs Licensed at all.",
+      "h1": "Zoom license types: plans, user types and add-ons explained",
+      "h2s": [
+        "Three layers: the plan, the user type and the add-ons",
+        "Basic: the free user type",
+        "Licensed: what a paid seat adds",
+        "Plans: Pro, Business, Business Plus and Enterprise",
+        "Add-on licenses: assigned per user, counted on their own",
+        "Billing cycle: monthly or annual, and when a change lands",
+        "Seeing all three in the portal",
+        "Who needs to be Licensed at all",
+        "Keeping license types matched to what people do"
+      ],
+      "word_count": 2181,
+      "kind": "article",
+      "images_dir": "public/images/blog/zoom-license-types/",
+      "last_commit": {
+        "date": "2026-12-09",
+        "author": "Ding",
+        "subject": "seo: Zoom license types: plans, user types and add-ons explained (#6)",
         "by_agent": true
       }
     },

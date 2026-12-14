@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-14",
+ "location_code": 2840,
+ "keywords": {
+  "how to cancel zoom subscription": {
+   "ours": null,
+   "our_url": null,
+   "volume": 1600,
+   "kd": 7,
+   "top10": [
+    {
+     "rank": 1,
+     "domain": "support.zoom.com",
+     "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066687"
+    },
+    {
+     "rank": 2,
+     "domain": "support.zoom.com",
+     "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083524"
+    },
+    {
+     "rank": 3,
+     "domain": "support.zoom.com",
+     "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066821"
+    },
+    {
+     "rank": 4,
+     "domain": "community.zoom.com",
+     "url": null
+    },
+    {
+     "rank": 5,
+     "domain": "justanswer.com",
+     "url": null
+    },
+    {
+     "rank": 6,
+     "domain": "devforum.zoom.us",
+     "url": null
+    },
+    {
+     "rank": 7,
+     "domain": "support.zoom.com",
+     "url": null
+    }
+   ],
+   "features": {
+    "featured_snippet": false,
+    "featured_snippet_domain": null,
+    "ai_overview": true,
+    "ai_overview_async": false,
+    "ai_overview_sources": [
+     "google.com"
+    ],
+    "video": true,
+    "knowledge_graph": false,
+    "discussions": false,
+    "people_also_ask": true,
+    "shopping": false,
+    "paid": false
+   }
+  },
+  "transfer zoom account ownership": {
+   "ours": null,
+   "our_url": null,
+   "volume": 20,
+   "kd": 0,
+   "top10": [
+    {
+     "rank": 1,
+     "domain": "devforum.zoom.us",
+     "url": "https://devforum.zoom.us/t/app-ownership-transfer/115201"
+    },
+    {
+     "rank": 2,
+     "domain": "community.zoom.com",
+     "url": "https://community.zoom.com/t5/Billing-Account-Management/Transferring-Ownership/m-p/205577"
+    },
+    {
+     "rank": 3,
+     "domain": "community.zoom.com",
+     "url": "https://community.zoom.com/meetings-2/transferring-account-ownership-after-previous-owner-account-has-been-closed-30133?lang=es"
+    },
+    {
+     "rank": 4,
+     "domain": "devforum.zoom.us",
+     "url": null
+    },
+    {
+     "rank": 5,
+     "domain": "justanswer.com",
+     "url": null
+    },
+    {
+     "rank": 6,
+     "domain": "community.zoom.com",
+     "url": null
+    },
+    {
+     "rank": 7,
+     "domain": "community.zoom.com",
+     "url": null
+    },
+    {
+     "rank": 8,
+     "domain": "community.zoom.com",
+     "url": null
+    },
+    {
+     "rank": 9,
+     "domain": "community.zoom.com",
+     "url": null
+    }
+   ],
+   "features": {
+    "featured_snippet": false,
+    "featured_snippet_domain": null,
+    "ai_overview": true,
+    "ai_overview_async": false,
+    "ai_overview_sources": [
+     "google.com"
+    ],
+    "video": false,
+    "knowledge_graph": false,
+    "discussions": false,
+    "people_also_ask": true,
+    "shopping": false,
+    "paid": false
+   }
+  },
+  "reduce zoom license quantity": {
+   "ours": null,
+   "our_url": null,
+   "volume": null,
+   "kd": null,
+   "top10": [
+    {
+     "rank": 1,
+     "domain": "justanswer.com",
+     "url": "https://www.justanswer.com/software/tjn14-cancel-zoom-paid-subscription-billing.html"
+    },
+    {
+     "rank": 2,
+     "domain": "techpresso.co",
+     "url": "https://techpresso.co/blog/zoom-pricing"
+    },
+    {
+     "rank": 3,
+     "domain": "community.zoom.com",
+     "url": null
+    },
+    {
+     "rank": 4,
+     "domain": "reddit.com",
+     "url": null
+    },
+    {
+     "rank": 5,
+     "domain": "community.adobe.com",
+     "url": null
+    },
+    {
+     "rank": 6,
+     "domain": "facebook.com",
+     "url": null
+    },
+    {
+     "rank": 7,
+     "domain": "zluri.com",
+     "url": null
+    },
+    {
+     "rank": 8,
+     "domain": "youtube.com",
+     "url": null
+    },
+    {
+     "rank": 9,
+     "domain": "stilt.com",
+     "url": null
+    }
+   ],
+   "features": {
+    "featured_snippet": false,
+    "featured_snippet_domain": null,
+    "ai_overview": true,
+    "ai_overview_async": true,
+    "ai_overview_sources": [],
+    "video": false,
+    "knowledge_graph": false,
+    "discussions": false,
+    "people_also_ask": true,
+    "shopping": false,
+    "paid": false
+   }
+  }
+ }
+}
