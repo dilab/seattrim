@@ -85,6 +85,22 @@ class Blog
                     'Keeping license types matched to what people do',
                 ],
             ],
+            'how-to-cancel-zoom-subscription' => [
+                'title' => 'How to cancel a Zoom subscription (or reduce it instead)',
+                'description' => 'Cancel a Zoom subscription where it\'s billed: the web portal, Google Play, the App Store or a reseller. What happens next, and when to reduce seats instead.',
+                'type' => 'spoke',
+                'published_at' => '2026-12-15',
+                'outline' => [
+                    'Where the subscription is billed decides where you cancel',
+                    'Canceling in the Zoom web portal: who can, and the steps',
+                    'What happens after you cancel: nothing, until the term ends',
+                    'Google Play, the App Store or a reseller: cancel where you pay',
+                    'When the Cancel Plan option isn\'t there',
+                    'Removing your card and deleting the account',
+                    'If the account is staying: reduce the quantity instead',
+                    'Checking the subscription before every renewal',
+                ],
+            ],
         ];
     }
 
