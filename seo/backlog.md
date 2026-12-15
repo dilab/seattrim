@@ -173,7 +173,9 @@
 - cluster: renewal
 - score: 5.6 (potential 8 × ease 10 × fit 7)
 - evidence: vol 1600/mo (topic 5760: kw + 2 PAA with data (20) + 23 variants (4140)), KD 7, intent informational, top5 median 850 words (3 pages), features: ai_overview, people_also_ask, video, big brands in top10: 6, ours: none, pages parsed 3/5 (3 fetched, all Zoom's help center, which holds ranks 1–3; the rest is Zoom's forums and unresolved redirects). The searcher is mostly an individual or small-team owner cancelling outright, wider than the ICP; the brief keeps the admin case (reduce instead of cancel) as the part only this site covers. The renewal cluster still has no hub
-- status: claimed:2026-12-15
+- status: in-review:#8
+- branch: seo/B-009-how-to-cancel-zoom-subscription
+- claimed: 2026-12-15
 - brief:
   intent: informational → how-to; an account owner or billing admin who wants the charges to stop, often days before a renewal, who may have looked for a Cancel button and not found it, or who only needs fewer seats and thinks cancelling is the only way
   must cover: who is allowed to cancel (owner, admin, or a role with billing privileges) and the web-portal steps in Plans and billing; add-ons are cancelled before the base plan; what happens afterwards (the plan runs to the end of the paid term, then the account becomes Basic); a subscription bought through Google Play, the Apple App Store or a reseller is cancelled there, not in the portal; when cancelling is blocked (unpaid balance, no self-service option, no access to the owner's email)
