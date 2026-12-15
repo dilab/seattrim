@@ -174,7 +174,7 @@
 - score: 5.6 (potential 8 × ease 10 × fit 7)
 - evidence: vol 1600/mo (topic 5760: kw + 2 PAA with data (20) + 23 variants (4140)), KD 7, intent informational, top5 median 850 words (3 pages), features: ai_overview, people_also_ask, video, big brands in top10: 6, ours: none, pages parsed 3/5 (3 fetched, all Zoom's help center, which holds ranks 1–3; the rest is Zoom's forums and unresolved redirects). The searcher is mostly an individual or small-team owner cancelling outright, wider than the ICP; the brief keeps the admin case (reduce instead of cancel) as the part only this site covers. The renewal cluster still has no hub
 - status: in-review:#8
-- review: round 1 needs-work 2026-12-15
+- review: round 2 ready 2026-12-15
 - revised: round 1 2026-12-15 (2/2 applied)
 - branch: seo/B-009-how-to-cancel-zoom-subscription
 - claimed: 2026-12-15
