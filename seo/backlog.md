@@ -216,7 +216,9 @@
 - score: 0.5 (potential 1 × ease 7 × fit 7)
 - evidence: vol none (topic <20: no Labs or Ads data for the keyword or its PAA), KD treated as 50, intent informational (from SERP; no Labs row), top5 median 1981 words (1 page, a pricing piece), features: ai_overview, people_also_ask, big brands in top10: 4, ours: none in the top 10, pages parsed 1/5 (1 unparsed, HTTP 403; 7 of 9 results were unresolved redirects or forums). The page was published 2026-12-01 and is 1627 words; this is an early signal on a 13-day-old page, and the owner may prefer to let it sit
 - gsc: 2026-12-11: striking — imps 0→28 (n/a%), pos n/a→8.6, ctr 0%, top query "zoom license management" (1 imps)
-- status: claimed:2026-12-16
+- status: in-review:#9
+- branch: seo/B-011-blog/reduce-zoom-license-quantity
+- claimed: 2026-12-16
 - brief:
   intent: informational → how-to; the account owner or billing admin a few weeks before renewal who wants the seat count on the bill to come down
   must cover: (1 page parsed, so this comes from the SERP titles and PAA) the direct answer to "how to reduce license in Zoom" in the first screen; reducing the quantity versus cancelling the subscription, since the top result and two others answer "cancel" for this query; the plan's seat limits that stop a reduction (only as Zoom's help center states them)
