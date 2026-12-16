@@ -218,6 +218,7 @@
 - gsc: 2026-12-11: striking — imps 0→28 (n/a%), pos n/a→8.6, ctr 0%, top query "zoom license management" (1 imps)
 - status: in-review:#9
 - review: round 1 needs-work 2026-12-16
+- revised: round 1 2026-12-16 (4/4 applied)
 - branch: seo/B-011-blog/reduce-zoom-license-quantity
 - claimed: 2026-12-16
 - brief:
