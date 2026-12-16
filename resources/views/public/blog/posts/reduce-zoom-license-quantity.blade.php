@@ -3,8 +3,8 @@
 
 <h2>How to reduce licenses in Zoom: the short answer</h2>
 <ol>
-    <li><strong>Unassign the licenses you don't need.</strong> Do it in <strong>User Management → Users</strong>. Only unassigned licenses can come off the plan.</li>
-    <li><strong>Lower the quantity on the plan.</strong> It's under <strong>Plan Management</strong> or <strong>Account Management → Billing</strong>.</li>
+    <li><strong>Unassign the licenses you don't need.</strong> Do it in <strong>User Management → Users</strong>. If you buy from Zoom online, only unassigned licenses can come off the plan.</li>
+    <li><strong>Lower the quantity on the plan.</strong> Click your profile picture, then <strong>Plans and Billing</strong>, and edit the plan.</li>
     <li><strong>Wait for the billing cycle to end.</strong> The smaller number applies from the next cycle, so make the change before the renewal date.</li>
 </ol>
 <p>On a contract or custom pricing, step 2 goes through Zoom or your reseller. Either way, it's the part of Zoom license management that reaches the invoice. Downgrades and deactivations only free seats you already pay for.</p>
@@ -55,13 +55,13 @@
 <p>Two things inflate the count without belonging to anyone active. Invitations sent with a Licensed seat and never accepted sit as pending users, and Zoom counts those separately in its plan usage figures, so clear the ones that are weeks old. A deactivated user should hold no license, but check anyway. <a href="{{ route('blog.show', 'zoom-deactivated-user-still-using-a-license') }}">Our explainer on deactivated users and licenses</a> covers what to do when one still shows as Licensed.</p>
 
 <h2>Where to reduce the quantity, and who can do it</h2>
-<p>The quantity lives in the billing part of the web portal, not in User Management. Depending on your account, it's under <strong>Plan Management</strong> or <strong>Account Management → Billing</strong>. Find the plan you're reducing and lower its license quantity to your target.</p>
+<p>The quantity lives in the billing part of the web portal, not in User Management. Click your profile picture or initials in the top-right corner, then <strong>Plans and Billing</strong>. Your plans are listed on a tab called <strong>Plan Management</strong> or <strong>Current Plans</strong>. On the plan you're reducing, click <strong>Manage</strong> or <strong>Edit Current Plan</strong>, and enter your target next to <strong>Number of users</strong>: the total you want to keep, not the number to remove. Review the change and click <strong>Place Order</strong>.</p>
 <p>Not everyone who manages users can open that page. You need to be the account owner, an admin, or have a role with billing permissions. If you can't see the billing menu when you sign in, ask the owner to make the change, or to give your role billing access.</p>
 <p>You can only remove licenses that aren't assigned. If the number you want isn't accepted, go back to the user list. Someone is still Licensed who you thought you'd freed.</p>
-<p>If the licenses are free and the number still isn't accepted, the plan may be the limit. Zoom's help center says license count options depend on the plan type, so ask Zoom before you promise finance a lower number.</p>
+<p>If the licenses are free and the number still isn't accepted, the plan may be the limit. Zoom's help center mentions minimum license requirements and sends you to its plans and pricing page for them, so check there before you promise finance a lower number.</p>
 
 <h2>When the reduction takes effect</h2>
-<p>Not today. Zoom's help center says a reduction in license quantity "will take effect at the end of your current billing cycle, not immediately". You keep the seats you've paid for until the cycle ends, and the lower number applies from the next one. Zoom gives "no refund or credit" for the seats you drop.</p>
+<p>Not today. Zoom's help center says license reductions "take effect at the end of your current billing cycle, not immediately". You keep the seats you've paid for until the cycle ends, and the lower number applies from the next one. Zoom gives "no refund or credit" for the seats you drop.</p>
 <p><img src="{{ asset('images/blog/reduce-zoom-license-quantity/takeaway.webp') }}" alt="A downgrade frees a seat. Only a smaller quantity changes the bill." width="1600" height="900" loading="lazy" decoding="async" class="w-full rounded-2xl"></p>
 <p>That has two consequences. The first is timing. The reduction has to be in before the renewal date. Make it the day after, and it waits for the end of a cycle that has only begun, which on an annual plan is a year away. Start at least 30 days before renewal, because the warnings, the replies and the approvals all take longer than the change in Billing does.</p>
 <p>The second is that the seats you're giving up are still yours until the cycle ends. If someone turns out to need a license back in the meantime, you can give them one.</p>
