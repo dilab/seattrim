@@ -173,7 +173,7 @@
 - cluster: renewal
 - score: 5.6 (potential 8 × ease 10 × fit 7)
 - evidence: vol 1600/mo (topic 5760: kw + 2 PAA with data (20) + 23 variants (4140)), KD 7, intent informational, top5 median 850 words (3 pages), features: ai_overview, people_also_ask, video, big brands in top10: 6, ours: none, pages parsed 3/5 (3 fetched, all Zoom's help center, which holds ranks 1–3; the rest is Zoom's forums and unresolved redirects). The searcher is mostly an individual or small-team owner cancelling outright, wider than the ICP; the brief keeps the admin case (reduce instead of cancel) as the part only this site covers. The renewal cluster still has no hub
-- status: in-review:#8
+- status: done:2026-12-17
 - review: round 2 ready 2026-12-15
 - revised: round 1 2026-12-15 (2/2 applied)
 - branch: seo/B-009-how-to-cancel-zoom-subscription
@@ -216,7 +216,7 @@
 - score: 0.5 (potential 1 × ease 7 × fit 7)
 - evidence: vol none (topic <20: no Labs or Ads data for the keyword or its PAA), KD treated as 50, intent informational (from SERP; no Labs row), top5 median 1981 words (1 page, a pricing piece), features: ai_overview, people_also_ask, big brands in top10: 4, ours: none in the top 10, pages parsed 1/5 (1 unparsed, HTTP 403; 7 of 9 results were unresolved redirects or forums). The page was published 2026-12-01 and is 1627 words; this is an early signal on a 13-day-old page, and the owner may prefer to let it sit
 - gsc: 2026-12-11: striking — imps 0→28 (n/a%), pos n/a→8.6, ctr 0%, top query "zoom license management" (1 imps)
-- status: in-review:#9
+- status: done:2026-12-17
 - review: round 2 ready 2026-12-16
 - revised: round 1 2026-12-16 (4/4 applied)
 - branch: seo/B-011-blog/reduce-zoom-license-quantity
