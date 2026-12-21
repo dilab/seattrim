@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-21",
   "root": "seattrim",
   "articles_glob": "resources/views/public/blog/posts/*.blade.php",
   "sitemap": null,
@@ -26,6 +26,39 @@
         "author": "xuding",
         "subject": "Licenses: downgrade Zoom Workplace/United bundle users instead of protecting them",
         "by_agent": false
+      }
+    },
+    {
+      "path": "/blog/how-to-cancel-zoom-subscription",
+      "file": "resources/views/public/blog/posts/how-to-cancel-zoom-subscription.blade.php",
+      "source": "articles",
+      "partial": {
+        "route": "blog.show",
+        "wrapper": "resources/views/public/blog/show.blade.php",
+        "registry": "app/Support/Blog.php"
+      },
+      "in_sitemap": false,
+      "title": "How to cancel a Zoom subscription (or reduce it instead)",
+      "description": "Cancel a Zoom subscription where it's billed: the web portal, Google Play, the App Store or a reseller. What happens next, and when to reduce seats instead.",
+      "h1": "How to cancel a Zoom subscription (or reduce it instead)",
+      "h2s": [
+        "Where the subscription is billed decides where you cancel",
+        "Canceling in the Zoom web portal: who can, and the steps",
+        "What happens after you cancel: nothing, until the term ends",
+        "Google Play, the App Store or a reseller: cancel where you pay",
+        "When the Cancel Plan option isn't there",
+        "Removing your card and deleting the account",
+        "If the account is staying: reduce the quantity instead",
+        "Checking the subscription before every renewal"
+      ],
+      "word_count": 1999,
+      "kind": "article",
+      "images_dir": "public/images/blog/how-to-cancel-zoom-subscription/",
+      "last_commit": {
+        "date": "2026-12-17",
+        "author": "Ding",
+        "subject": "seo: How to cancel a Zoom subscription (or reduce it instead) (#8)",
+        "by_agent": true
       }
     },
     {
@@ -76,6 +109,8 @@
       "description": "The order of operations for a smaller Zoom bill: free the licenses, reduce the quantity in Billing, and know when the change takes effect.",
       "h1": "How to reduce your Zoom license quantity before renewal",
       "h2s": [
+        "How to reduce licenses in Zoom: the short answer",
+        "Reduce or cancel: which one you need",
         "The order matters: free the seats, then reduce the quantity",
         "Work out the number to renew at",
         "Unassign licenses until the count fits",
@@ -85,13 +120,13 @@
         "Licenses that aren't user seats",
         "Making the renewal count a routine"
       ],
-      "word_count": 1627,
+      "word_count": 1961,
       "kind": "article",
       "images_dir": "public/images/blog/reduce-zoom-license-quantity/",
       "last_commit": {
-        "date": "2026-12-01",
+        "date": "2026-12-17",
         "author": "Ding",
-        "subject": "seo: How to reduce your Zoom license quantity before renewal (#2)",
+        "subject": "seo: refresh /blog/reduce-zoom-license-quantity (#9)",
         "by_agent": true
       }
     },

@@ -1,0 +1,562 @@
+{
+ "site": "sc-domain:seattrim.com",
+ "origin": "https://seattrim.com",
+ "window": {
+  "from": "2026-11-21",
+  "to": "2026-12-18",
+  "days": 28
+ },
+ "baseline": {
+  "from": "2026-10-24",
+  "to": "2026-11-20",
+  "days": 28
+ },
+ "min_impressions": 10,
+ "totals": {
+  "current": {
+   "clicks": 2,
+   "impressions": 266,
+   "ctr": 0.0075,
+   "position": 16.5
+  },
+  "prior": {
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": null
+  },
+  "delta": {
+   "clicks": 2,
+   "clicks_pct": null,
+   "impressions": 266,
+   "impressions_pct": null,
+   "position": null
+  }
+ },
+ "pages": [
+  {
+   "path": "/blog/zoom-license-types",
+   "url": "https://seattrim.com/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 76,
+   "ctr": 0,
+   "position": 33.6,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 76,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/blog/zoom-deactivated-user-still-using-a-license",
+   "url": "https://seattrim.com/blog/zoom-deactivated-user-still-using-a-license",
+   "clicks": 1,
+   "impressions": 64,
+   "ctr": 0.0156,
+   "position": 6.8,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 1,
+    "clicks_pct": null,
+    "impressions": 64,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/blog/reduce-zoom-license-quantity",
+   "url": "https://seattrim.com/blog/reduce-zoom-license-quantity",
+   "clicks": 0,
+   "impressions": 37,
+   "ctr": 0,
+   "position": 9.4,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 37,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/blog/zoom-inactive-users-report-explained",
+   "url": "https://seattrim.com/blog/zoom-inactive-users-report-explained",
+   "clicks": 1,
+   "impressions": 35,
+   "ctr": 0.0286,
+   "position": 4.5,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 1,
+    "clicks_pct": null,
+    "impressions": 35,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/blog/how-to-free-up-zoom-licenses",
+   "url": "https://seattrim.com/blog/how-to-free-up-zoom-licenses",
+   "clicks": 0,
+   "impressions": 18,
+   "ctr": 0,
+   "position": 29.4,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 18,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/",
+   "url": "https://seattrim.com/",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 4,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 10,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/zoom-license-audit",
+   "url": "https://seattrim.com/zoom-license-audit",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 18.3,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 8,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/register",
+   "url": "https://seattrim.com/register",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 5.2,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 5,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/support",
+   "url": "https://seattrim.com/support",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 2.7,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 3,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/docs",
+   "url": "https://seattrim.com/docs",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 3,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 2,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/forgot-password",
+   "url": "https://seattrim.com/forgot-password",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 57.5,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 2,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/pricing",
+   "url": "https://seattrim.com/pricing",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 3.5,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 2,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/blog",
+   "url": "https://seattrim.com/blog",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 1,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/docs/faq",
+   "url": "https://seattrim.com/docs/faq",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 1,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/docs/remove-the-app",
+   "url": "https://seattrim.com/docs/remove-the-app",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 1,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  },
+  {
+   "path": "/terms",
+   "url": "https://seattrim.com/terms",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prior": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": null
+   },
+   "delta": {
+    "clicks": 0,
+    "clicks_pct": 0,
+    "impressions": 1,
+    "impressions_pct": null,
+    "position": null
+   },
+   "decaying": false
+  }
+ ],
+ "striking": [],
+ "top_queries": [
+  {
+   "query": "zoom licence",
+   "page": "/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 65
+  },
+  {
+   "query": "zoom licenses",
+   "page": "/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 65.3
+  },
+  {
+   "query": "zoom license management",
+   "page": "/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 42.6
+  },
+  {
+   "query": "zoom licensing",
+   "page": "/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 67.8
+  },
+  {
+   "query": "zoom licences",
+   "page": "/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 61.5
+  },
+  {
+   "query": "zoom license management",
+   "page": "/blog/how-to-free-up-zoom-licenses",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 60.3
+  },
+  {
+   "query": "settle trim online",
+   "page": "/register",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "query": "trim forgot password",
+   "page": "/forgot-password",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 57.5
+  },
+  {
+   "query": "zoom license management",
+   "page": "/blog/reduce-zoom-license-quantity",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 35.5
+  },
+  {
+   "query": "assign license zoom",
+   "page": "/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "query": "settrim",
+   "page": "/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "query": "types of zoom accounts",
+   "page": "/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 70
+  },
+  {
+   "query": "zoom account options",
+   "page": "/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 72
+  },
+  {
+   "query": "zoom basic plan",
+   "page": "/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "query": "zoom business license",
+   "page": "/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "query": "zoom licencja",
+   "page": "/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "query": "zoom license types",
+   "page": "/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 38
+  },
+  {
+   "query": "zoom licensed user",
+   "page": "/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25
+  },
+  {
+   "query": "zoom licensed vs basic",
+   "page": "/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "query": "zoom professional license",
+   "page": "/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 74
+  },
+  {
+   "query": "zoom unlicensed room",
+   "page": "/blog/zoom-license-types",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 37
+  }
+ ],
+ "decaying_count": 0
+}
