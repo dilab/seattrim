@@ -122,6 +122,7 @@
 - status: in-review:#10
 - branch: seo/B-006-zoom-basic-license
 - claimed: 2026-12-22
+- review: round 1 ready 2026-12-22
 - brief:
   intent: informational → guide; an admin about to move someone from Licensed to Basic (or a user who just was) who wants to know what a Basic user can still do
   must cover: what a Basic license is and that it is free; what a Basic user can and cannot do compared with Licensed; what changes for a user moved from Licensed to Basic inside a paid account; how to see who is Basic in User Management; how to move a user back to Licensed
