@@ -40,6 +40,7 @@ test('public pages render with titles, descriptions and Open Graph tags', functi
     ['blog.show', ['slug' => 'reduce-zoom-license-quantity'], 'How to reduce your Zoom license quantity before renewal', 'When the reduction takes effect'],
     ['blog.show', ['slug' => 'zoom-license-types'], 'Zoom license types: plans, user types and add-ons explained', 'Who needs to be Licensed at all'],
     ['blog.show', ['slug' => 'how-to-cancel-zoom-subscription'], 'How to cancel a Zoom subscription (or reduce it instead)', 'When the Cancel Plan option isn'],
+    ['blog.show', ['slug' => 'zoom-basic-license'], 'Zoom Basic license: what a Basic user can and can&#039;t do', 'Moving a user back to Licensed'],
 ]);
 
 test('unknown docs and blog pages are 404', function () {
