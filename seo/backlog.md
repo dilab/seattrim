@@ -119,7 +119,7 @@
 - cluster: reclaim-licenses
 - score: 1.8 (potential 5 × ease 4 × fit 9)
 - evidence: vol 140/mo (topic 430: kw + 1 PAA with data (10) + 3 variants (280)), KD 41 (the 2026-11-30 pool had 27), intent informational, top5 median n/a, features: ai_overview, people_also_ask, big brands in top10: 5, ours: none, pages parsed 0/5 (the one resolved article is behind a university login; the rest is Reddit, YouTube, Zoom's forum and unresolved redirects, so must cover comes from titles and PAA). Not in the score: zylo.com ranks 9 for "zoom basic plan" (9,900/mo, KD 44), which this page would also answer
-- status: open
+- status: claimed:2026-12-22
 - brief:
   intent: informational → guide; an admin about to move someone from Licensed to Basic (or a user who just was) who wants to know what a Basic user can still do
   must cover: what a Basic license is and that it is free; what a Basic user can and cannot do compared with Licensed; what changes for a user moved from Licensed to Basic inside a paid account; how to see who is Basic in User Management; how to move a user back to Licensed
