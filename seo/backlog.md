@@ -119,7 +119,7 @@
 - cluster: reclaim-licenses
 - score: 1.8 (potential 5 × ease 4 × fit 9)
 - evidence: vol 140/mo (topic 430: kw + 1 PAA with data (10) + 3 variants (280)), KD 41 (the 2026-11-30 pool had 27), intent informational, top5 median n/a, features: ai_overview, people_also_ask, big brands in top10: 5, ours: none, pages parsed 0/5 (the one resolved article is behind a university login; the rest is Reddit, YouTube, Zoom's forum and unresolved redirects, so must cover comes from titles and PAA). Not in the score: zylo.com ranks 9 for "zoom basic plan" (9,900/mo, KD 44), which this page would also answer
-- status: in-review:#10
+- status: done:2026-12-23
 - branch: seo/B-006-zoom-basic-license
 - claimed: 2026-12-22
 - review: round 1 ready 2026-12-22
