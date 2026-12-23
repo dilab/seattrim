@@ -101,6 +101,20 @@ class Blog
                     'Checking the subscription before every renewal',
                 ],
             ],
+            'zoom-basic-license' => [
+                'title' => 'Zoom Basic license: what a Basic user can and can\'t do',
+                'description' => 'What a Zoom Basic license means inside a paid account: what a user keeps and loses when moved from Licensed to Basic, and how to move them back.',
+                'type' => 'spoke',
+                'published_at' => '2026-12-22',
+                'outline' => [
+                    'Basic is a user type as well as a free plan',
+                    'What a Basic user can and can\'t do',
+                    'What changes when you move someone from Licensed to Basic',
+                    'Seeing who is Basic in User Management',
+                    'Moving a user back to Licensed',
+                    'Checking who is Licensed and who is Basic every quarter',
+                ],
+            ],
         ];
     }
 
