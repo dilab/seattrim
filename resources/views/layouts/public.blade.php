@@ -109,7 +109,7 @@
                 </div>
                 <div class="flex flex-wrap items-center justify-between gap-3 border-t border-ink-100 pt-6 text-[13px] text-ink-500">
                     <span>{{ __('SeatTrim is not affiliated with Zoom Video Communications, Inc.') }}</span>
-                    <span class="inline-flex h-7 items-center gap-2 rounded-full bg-ink-100 px-3 text-[11px] font-medium text-ink-700">{{ __('Available on Zoom App Marketplace') }}</span>
+                    <a href="{{ config('zoom.marketplace_url') }}" target="_blank" rel="noopener" class="inline-flex h-7 items-center gap-2 rounded-full bg-ink-100 px-3 text-[11px] font-medium text-ink-700 hover:bg-ink-200 hover:text-ink-900">{{ __('Available on Zoom App Marketplace') }}</a>
                 </div>
                 {{-- Directory badges: each listing site verifies its link is on this page; removing one drops that listing. --}}
                 <div class="flex flex-wrap items-center gap-3">

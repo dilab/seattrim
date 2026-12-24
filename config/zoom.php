@@ -30,6 +30,9 @@ return [
     'oauth_base_url' => 'https://zoom.us/oauth',
     'api_base_url' => 'https://api.zoom.us/v2',
 
+    // Public listing on the Zoom App Marketplace (approved 2026-12-24).
+    'marketplace_url' => 'https://marketplace.zoom.us/apps/JWJj-mbJRp6YOO8zAH2shg',
+
     // Granular scopes requested at install time. Least privilege: each one
     // maps to exactly one capability in docs/zoom-api-notes.md.
     'scopes' => [

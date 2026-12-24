@@ -14,7 +14,7 @@
         <li>{{ __('The first scan runs. It reads users, the last 90 days of host reports (180 if you choose that threshold) and plan usage. Most accounts finish in under a minute.') }}</li>
     </ol>
     <h2>{{ __('Adding from the Zoom App Marketplace') }}</h2>
-    <p>{{ __('You can also start from the SeatTrim listing on the Zoom App Marketplace: click Visit Site to Add, sign in to SeatTrim or create an account, and follow the same steps.') }}</p>
+    <p>{{ __('You can also start from the') }} <a href="{{ config('zoom.marketplace_url') }}" target="_blank" rel="noopener">{{ __('SeatTrim listing on the Zoom App Marketplace') }}</a>. {{ __('Click Visit Site to Add, sign in to SeatTrim or create an account, and follow the same steps.') }}</p>
     <h2>{{ __('Troubleshooting') }}</h2>
     <p>{{ __('"Invalid redirect", "You do not have permission", or a scan that reports missing scopes: see') }} <a href="{{ route('docs.show', 'troubleshooting') }}">{{ __('Troubleshooting') }}</a>.</p>
 </x-public.docs-layout>

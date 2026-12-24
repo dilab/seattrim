@@ -43,6 +43,14 @@ test('public pages render with titles, descriptions and Open Graph tags', functi
     ['blog.show', ['slug' => 'zoom-basic-license'], 'Zoom Basic license: what a Basic user can and can&#039;t do', 'Moving a user back to Licensed'],
 ]);
 
+test('the footer badge and the add-the-app doc link to the Zoom App Marketplace listing', function () {
+    $href = 'href="'.config('zoom.marketplace_url').'"';
+
+    expect(config('zoom.marketplace_url'))->toStartWith('https://marketplace.zoom.us/apps/');
+    $this->get(route('home'))->assertOk()->assertSee($href, false);
+    $this->get(route('docs.show', 'add-the-app'))->assertOk()->assertSee($href, false)->assertSee('Visit Site to Add');
+});
+
 test('unknown docs and blog pages are 404', function () {
     $this->get('/docs/nope')->assertNotFound();
     $this->get('/blog/nope')->assertNotFound();
